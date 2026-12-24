@@ -73,10 +73,12 @@ layout: null
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Figtree:wght@400;600&amp;display=swap"
       rel="stylesheet"
     />
+    <!-- #region Stylesheet with cache busting -->
     <link
       rel="stylesheet"
       href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}"
     />
+    <!-- #endregion Stylesheet with cache busting -->
   </head>
   <body>
     <main id="deck">
@@ -179,13 +181,15 @@ layout: null
               >
                 Professional Skills
               </h3>
+              <!-- #region Professional skills -->
               <div class="chips">
-                <span>Computational Thinking</span>
-                <span>Analytical Problem-Solving</span>
-                <span>Collaboration &amp; Team Communication</span>
-                <span>Ownership</span>
-                <span>Adaptability</span>
+                <span>Problem Solving</span>
+                <span>Technical Communication</span>
+                <span>Cross-team Collaboration</span>
+                <span>Documentation</span>
+                <span>Leadership</span>
               </div>
+              <!-- #endregion Professional skills -->
             </div>
             <div class="box">
               <h3 data-id="Kontak" data-ja="連絡先">Contact</h3>
@@ -254,9 +258,8 @@ layout: null
                 class="more"
                 data-id="{{ job.detail.id | escape }}"
                 data-ja="{{ job.detail.ja | escape }}"
+              >{{ job.detail.en | escape }}</p
               >
-                {{ job.detail.en | escape }}
-              </p>
               <p
                 class="hint"
                 data-id="Ketuk untuk detail"
@@ -394,7 +397,9 @@ layout: null
       </form>
     </dialog>
     <!-- #endregion Popup -->
+    <!-- #region Scripts with cache busting -->
     <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script src="{{ '/assets/js/hero.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <!-- #endregion Scripts with cache busting -->
   </body>
 </html>

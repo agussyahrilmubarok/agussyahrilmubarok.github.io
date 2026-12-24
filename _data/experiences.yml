@@ -8,16 +8,33 @@
     en: Operations & Maintenance team supporting Store O2O, Store Inventory and the Order Management System.
     id: Tim Operations & Maintenance yang mendukung Store O2O, Store Inventory, dan Order Management System.
     ja: 運用保守チームで店舗O2O、在庫管理、注文管理システムを担当。
+# #region MZS Software House
 - style: w6
-  title: Backend Engineer · MZS Software House
+  title: Backend Engineer · MZS Software House (Freelance)
   period:
-    en: December 2021 – November 2023
-    id: Desember 2021 – November 2023
-    ja: 2021年12月～2023年11月
+    en: December 2021 – November 2023 · Kuningan · Hybrid
+    id: Desember 2021 – November 2023 · Kuningan · Hybrid
+    ja: 2021年12月～2023年11月 · クニンガン · ハイブリッド
   detail:
-    en: Built REST APIs in Go, managed SQL databases, automated CI/CD with Docker, Kubernetes and AWS, and built event-driven microservices with Kafka in Scrum.
-    id: Membangun REST API dengan Go, mengelola database SQL, otomatisasi CI/CD dengan Docker, Kubernetes, dan AWS, serta microservices event-driven dengan Kafka dalam Scrum.
-    ja: GoでREST APIを開発し、SQLデータベースを管理。Docker、Kubernetes、AWSでCI/CDを自動化し、Kafkaでイベント駆動型マイクロサービスを構築（スクラム）。
+    en: |-
+      • Developed, tested, and documented RESTful APIs using Java and Golang.
+      • Managed relational SQL databases for backend services.
+      • Automated CI/CD pipelines using Docker, Kubernetes, and AWS.
+      • Built event-driven microservices using Apache Kafka.
+      • Delivered features in Agile/Scrum sprints via code reviews and daily stand-ups.
+    id: |-
+      • Mengembangkan, menguji, dan mendokumentasikan RESTful API menggunakan Java dan Golang.
+      • Mengelola database SQL relasional untuk layanan backend.
+      • Mengotomatisasi pipeline CI/CD menggunakan Docker, Kubernetes, dan AWS.
+      • Membangun microservices event-driven menggunakan Apache Kafka.
+      • Merilis fitur dalam sprint Agile/Scrum melalui code review dan daily stand-up.
+    ja: |-
+      • JavaとGolangでRESTful APIを開発、テスト、文書化。
+      • バックエンドサービス向けのリレーショナルSQLデータベースを管理。
+      • Docker、Kubernetes、AWSでCI/CDパイプラインを自動化。
+      • Apache Kafkaでイベント駆動型マイクロサービスを構築。
+      • コードレビューとデイリースタンドアップを通じ、アジャイル／スクラムのスプリントで機能を提供。
+# #endregion MZS Software House
 - style: w3
   title: Process Engineer · PT Astra Honda Motor
   period:

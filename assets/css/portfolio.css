@@ -462,3 +462,15 @@ section {
   scrollbar-color: var(--line) transparent;
 }
 /* #endregion Scrollbar */
+
+/* #region Popup Actions */
+#dlg #di {
+  margin-top: 8px;
+}
+/* Close is the secondary action, so it uses an outline style */
+#dlg button.btn {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+/* #endregion Popup Actions */

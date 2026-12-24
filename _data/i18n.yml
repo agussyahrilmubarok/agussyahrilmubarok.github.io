@@ -34,6 +34,7 @@ ja:
   language: 言語
   more: 詳しく見る
   close: 閉じる
+  view_github: GitHubで見る
   english_only: 詳しい事例紹介は英語のみです。
 en:
   title: Agus Syahril Mubarok | Software Engineer
@@ -71,6 +72,7 @@ en:
   language: Language
   more: Read more
   close: Close
+  view_github: View on GitHub
 id:
   title: Agus Syahril Mubarok | Software Engineer
   description: 'Portofolio Agus Syahril Mubarok, Software Engineer di Jakarta: pengalaman backend dan cloud, pendidikan, sertifikasi, dan proyek.'
@@ -107,4 +109,5 @@ id:
   language: Bahasa
   more: Selengkapnya
   close: Tutup
+  view_github: Lihat di GitHub
   english_only: Studi kasus lengkap hanya tersedia dalam bahasa Inggris.

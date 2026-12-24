@@ -62,7 +62,13 @@ $$(".pop").forEach(
       e.preventDefault();
       $("#dt").textContent = b.querySelector("h3").textContent;
       $("#di").textContent = b.dataset.info;
-      $("#dl").href = b.href;
+      const link = $("#dl");
+      link.href = b.href;
+      // GitHub cards open a repository list, so the label says so
+      link.textContent =
+        new URL(b.href).hostname === "github.com"
+          ? link.dataset.github
+          : link.dataset.more;
       $("#dlg").showModal();
     }),
 );
@@ -155,3 +161,16 @@ const at = sections.indexOf(location.hash);
 if (at > 0) deck.scrollLeft = at * deck.clientWidth;
 mark(Math.max(at, 0));
 // #endregion Deep Link
+
+// #region Close Popup on Backdrop Click
+$("#dlg").addEventListener("click", (e) => {
+  if (e.target !== e.currentTarget) return;
+  const r = e.currentTarget.getBoundingClientRect();
+  const outside =
+    e.clientX < r.left ||
+    e.clientX > r.right ||
+    e.clientY < r.top ||
+    e.clientY > r.bottom;
+  if (outside) e.currentTarget.close();
+});
+// #endregion Close Popup on Backdrop Click

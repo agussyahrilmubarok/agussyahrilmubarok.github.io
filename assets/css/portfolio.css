@@ -454,3 +454,11 @@ html:lang(ja) h1 {
   }
 }
 /* #endregion Greeting */
+
+/* #region Scrollbar */
+/* Thin scrollbar that matches the current theme */
+section {
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+/* #endregion Scrollbar */

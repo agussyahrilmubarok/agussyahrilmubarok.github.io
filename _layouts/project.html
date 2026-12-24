@@ -1,50 +1,92 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<!-- #region SEO -->
-<title>{{ page.title }} | {{ site.title }}</title>
-<meta name="description" content="{{ page.lead | strip_html | truncate: 160 | escape }}">
-<link rel="canonical" href="{{ page.url | absolute_url }}">
-<link rel="icon" href="{{ '/assets/ico/favicon.ico' | relative_url }}">
-<meta property="og:title" content="{{ page.title | escape }}">
-<meta property="og:description" content="{{ page.lead | truncate: 160 | escape }}">
-<!-- #endregion SEO -->
-<script>
-// #region Theme (sama dengan halaman utama)
-try{var d=document.documentElement;d.dataset.c=localStorage.getItem('color')||'forest';d.classList.toggle('light',(localStorage.getItem('theme')||'light')==='light')}catch(e){}
-// #endregion Theme
-</script>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ '/assets/css/project.css' | relative_url }}">
-</head>
-<body>
-<main class="page">
-  <!-- #region Hero -->
-  <header class="hero">
-    <div class="title"><h1>{{ page.title }}</h1><p>{{ page.lead }}</p></div>
-    {% for fact in page.facts %}<div class="fact"><b>{{ fact.label }}</b>{{ fact.value }}</div>{% endfor %}
-    {% if page.cover %}<div class="cover"><img src="{{ page.cover | relative_url }}" alt="{{ page.title }} cover"></div>{% endif %}
-  </header>
-  <!-- #endregion Hero -->
-  <!-- #region Article -->
-  <div class="body">
-    <nav class="toc" aria-label="On this page"></nav>
-    <article>{{ content }}</article>
-  </div>
-  <!-- #endregion Article -->
-  <!-- #region Previous & Next -->
-  {% assign list = site.projects | sort: 'order' %}
-  <div class="pager">
-    {% for item in list %}{% if item.url == page.url %}
-      {% unless forloop.first %}{% assign i = forloop.index0 | minus: 1 %}<a href="{{ list[i].url | relative_url }}">← {{ list[i].title }}</a>{% else %}<span></span>{% endunless %}
-      {% unless forloop.last %}{% assign j = forloop.index0 | plus: 1 %}<a href="{{ list[j].url | relative_url }}">{{ list[j].title }} →</a>{% endunless %}
-    {% endif %}{% endfor %}
-  </div>
-  <!-- #endregion Previous & Next -->
-</main>
-<div class="dock"><a href="{{ '/#portfolio' | relative_url }}">← Portfolio</a><button id="mode" aria-label="Toggle light or dark mode">🌓</button><a href="#" aria-label="Back to top">↑</a></div>
-<script src="{{ '/assets/js/project.js' | relative_url }}"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <!-- #region SEO -->
+    <title>{{ page.title }} | {{ site.title }}</title>
+    <meta
+      name="description"
+      content="{{ page.lead | strip_html | truncate: 160 | escape }}"
+    />
+    <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <link rel="icon" href="{{ '/assets/ico/favicon.ico' | relative_url }}" />
+    <meta property="og:title" content="{{ page.title | escape }}" />
+    <meta
+      property="og:description"
+      content="{{ page.lead | truncate: 160 | escape }}"
+    />
+    <!-- #endregion SEO -->
+    <script>
+      // #region Theme (sama dengan halaman utama)
+      try {
+        var d = document.documentElement;
+        d.dataset.c = localStorage.getItem("color") || "forest";
+        d.classList.toggle(
+          "light",
+          (localStorage.getItem("theme") || "light") === "light",
+        );
+      } catch (e) {}
+      // #endregion Theme
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ '/assets/css/project.css' | relative_url }}"
+    />
+  </head>
+  <body>
+    <main class="page">
+      <!-- #region Hero -->
+      <header class="hero">
+        <div class="title">
+          <h1>{{ page.title }}</h1>
+          <p>{{ page.lead }}</p>
+        </div>
+        {% for fact in page.facts %}
+        <div class="fact"><b>{{ fact.label }}</b>{{ fact.value }}</div>
+        {% endfor %} {% if page.cover %}
+        <div class="cover">
+          <img
+            src="{{ page.cover | relative_url }}"
+            alt="{{ page.title }} cover"
+          />
+        </div>
+        {% endif %}
+      </header>
+      <!-- #endregion Hero -->
+      <!-- #region Article -->
+      <div class="body">
+        <nav class="toc" aria-label="On this page"></nav>
+        <article>{{ content }}</article>
+      </div>
+      <!-- #endregion Article -->
+      <!-- #region Previous & Next -->
+      {% assign list = site.projects | sort: 'order' %}
+      <div class="pager">
+        {% for item in list %}{% if item.url == page.url %} {% unless
+        forloop.first %}{% assign i = forloop.index0 | minus: 1 %}<a
+          href="{{ list[i].url | relative_url }}"
+          >← {{ list[i].title }}</a
+        >{% else %}<span></span>{% endunless %} {% unless forloop.last %}{%
+        assign j = forloop.index0 | plus: 1 %}<a
+          href="{{ list[j].url | relative_url }}"
+          >{{ list[j].title }} →</a
+        >{% endunless %} {% endif %}{% endfor %}
+      </div>
+      <!-- #endregion Previous & Next -->
+    </main>
+    <div class="dock">
+      <a href="{{ '/#portfolio' | relative_url }}">← Portfolio</a
+      ><button id="mode" aria-label="Toggle light or dark mode">🌓</button
+      ><a href="#" aria-label="Back to top">↑</a>
+    </div>
+    <script src="{{ '/assets/js/project.js' | relative_url }}"></script>
+  </body>
 </html>

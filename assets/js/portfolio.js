@@ -4,6 +4,8 @@ const $ = (s) => document.querySelector(s),
 const deck = $("#deck"),
   nav = $("#nav"),
   tabs = $$("#nav button:not(#more)");
+const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const behavior = () => (reducedMotion.matches ? "auto" : "smooth");
 let cur = -1,
   down = null,
   moved = false;
@@ -13,11 +15,11 @@ function mark(i) {
   tabs.forEach((b, n) => b.setAttribute("aria-current", n === i));
   nav.scrollTo({
     left: tabs[i].offsetLeft - (nav.clientWidth - tabs[i].offsetWidth) / 2,
-    behavior: "smooth",
+    behavior: behavior(),
   });
 }
 const go = (i) =>
-  deck.scrollTo({ left: i * deck.clientWidth, behavior: "smooth" });
+  deck.scrollTo({ left: i * deck.clientWidth, behavior: behavior() });
 deck.addEventListener("scroll", () =>
   mark(Math.round(deck.scrollLeft / deck.clientWidth)),
 );
@@ -36,8 +38,9 @@ addEventListener("pointermove", (e) => {
 addEventListener("pointerup", () => (down = null));
 tabs.forEach(
   (b, i) =>
-    (b.onclick = () => {
-      if (!moved) go(i);
+    (b.onclick = (e) => {
+      // e.detail is 0 for keyboard activation, which is never a drag
+      if (!moved || e.detail === 0) go(i);
     }),
 );
 addEventListener("keydown", (e) => {
@@ -49,17 +52,15 @@ addEventListener("resize", () => (deck.scrollLeft = cur * deck.clientWidth));
 // #endregion Navigation
 
 // #region Cards, Popup & Filter
-$$(".acc").forEach(
-  (b) =>
-    (b.onclick = () =>
-      b.setAttribute("aria-expanded", b.classList.toggle("open"))),
-);
 $$(".pop").forEach(
   (b) =>
-    (b.onclick = () => {
+    (b.onclick = (e) => {
+      // Keep the native behavior for "open in new tab" clicks
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      e.preventDefault();
       $("#dt").textContent = b.querySelector("h3").textContent;
       $("#di").textContent = b.dataset.info;
-      $("#dl").href = b.dataset.url;
+      $("#dl").href = b.href;
       $("#dlg").showModal();
     }),
 );

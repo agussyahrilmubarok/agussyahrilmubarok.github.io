@@ -19,6 +19,12 @@
       property="og:description"
       content="{{ page.lead | truncate: 160 | escape }}"
     />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="{{ page.url | absolute_url }}" />
+    <meta
+      property="og:image"
+      content="{{ page.cover | default: '/assets/ico/android-chrome-512x512.png' | replace: '+', '%2B' | absolute_url }}"
+    />
     <!-- #endregion SEO -->
     <script>
       // #region Theme (same as the home page)
@@ -33,6 +39,10 @@
     <link
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap"
       rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="{{ '/assets/css/theme.css' | relative_url }}?v={{ site.time | date: '%s' }}"
     />
     <link
       rel="stylesheet"
@@ -52,6 +62,8 @@
         {% endfor %} {% if page.cover %}
         <div class="cover">
           <img
+            width="{{ page.cover_width }}"
+            height="{{ page.cover_height }}"
             src="{{ page.cover | relative_url }}"
             alt="{{ page.title }} cover"
           />
@@ -81,7 +93,7 @@
       <!-- #endregion Previous & Next -->
     </main>
     <div class="dock">
-      <a href="{{ '/#portfolio' | relative_url }}">← Portfolio</a
+      <a id="back" href="{{ '/#portfolio' | relative_url }}">← Portfolio</a
       ><button id="mode" aria-label="Toggle light or dark mode">🌓</button
       ><a href="#" aria-label="Back to top">↑</a>
     </div>

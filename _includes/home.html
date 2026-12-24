@@ -11,6 +11,8 @@
     <!-- #region Theme and language preference (runs before first paint) -->
     <script>
       try {
+        // Project pages use this to link back to the same language
+        sessionStorage.setItem("home", "{{ page.url | relative_url }}");
         {% if page.url == "/" %}// Japanese is the default; honor a language the visitor picked earlier
         var l = localStorage.getItem("lang");
         if (l === "en" || l === "id") location.replace("/" + l + "/" + location.hash);
@@ -34,23 +36,23 @@
     <link rel="alternate" hreflang="id" href="{{ '/id/' | absolute_url }}" />
     <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}" />
     <link
-      href="https://agussyahrilmubarok.github.io/assets/ico/favicon.ico"
+      href="{{ '/assets/ico/favicon.ico' | relative_url }}"
       rel="icon"
       sizes="any"
     />
     <link
-      href="https://agussyahrilmubarok.github.io/assets/ico/favicon-32x32.png"
+      href="{{ '/assets/ico/favicon-32x32.png' | relative_url }}"
       rel="icon"
       sizes="32x32"
       type="image/png"
     />
     <link
-      href="https://agussyahrilmubarok.github.io/assets/ico/apple-touch-icon.png"
+      href="{{ '/assets/ico/apple-touch-icon.png' | relative_url }}"
       rel="apple-touch-icon"
       sizes="180x180"
     />
     <link
-      href="https://agussyahrilmubarok.github.io/assets/ico/site.webmanifest"
+      href="{{ '/assets/ico/site.webmanifest' | relative_url }}"
       rel="manifest"
     />
     <meta content="website" property="og:type" />
@@ -64,7 +66,7 @@
     />
     <meta content="{{ page.url | absolute_url }}" property="og:url" />
     <meta
-      content="https://agussyahrilmubarok.github.io/assets/ico/android-chrome-512x512.png"
+      content="{{ '/assets/ico/android-chrome-512x512.png' | absolute_url }}"
       property="og:image"
     />
     <meta content="summary" name="twitter:card" />
@@ -74,7 +76,7 @@
         "@type": "Person",
         "name": "Agus Syahril Mubarok",
         "jobTitle": "Software Engineer",
-        "url": "https://agussyahrilmubarok.github.io/",
+        "url": "{{ '/' | absolute_url }}",
         "sameAs": [
           "https://github.com/agussyahrilmubarok",
           "https://www.linkedin.com/in/agus-syahril-mubarok",
@@ -88,6 +90,10 @@
       rel="stylesheet"
     />
     <!-- #region Stylesheet with cache busting -->
+    <link
+      rel="stylesheet"
+      href="{{ '/assets/css/theme.css' | relative_url }}?v={{ site.time | date: '%s' }}"
+    />
     <link
       rel="stylesheet"
       href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}"
@@ -107,19 +113,19 @@
               <!-- #region Profile buttons -->
               <a
                 class="btn"
-                href="https://agussyahrilmubarok.github.io/assets/cv.pdf"
+                href="{{ '/assets/cv.pdf' | relative_url }}"
                 rel="noopener"
                 target="_blank"
                 >{{ t.cv }}</a
               ><a
                 class="btn"
-                href="https://agussyahrilmubarok.github.io/assets/resume.pdf"
+                href="{{ '/assets/resume.pdf' | relative_url }}"
                 rel="noopener"
                 target="_blank"
                 >{{ t.resume }}</a
               ><a
                 class="btn"
-                href="https://agussyahrilmubarok.github.io/playground"
+                href="{{ '/playground' | relative_url }}"
                 rel="noopener"
                 target="_blank"
                 >{{ t.playground }}</a
@@ -182,7 +188,7 @@
               <h3>{{ t.contact }}</h3>
               <div class="chips icons">
                 <a
-                  href="mailto:mrschwartx@gmail.com"
+                  href="mailto:agussyahrilmubarok@gmail.com"
                   target="_blank"
                   rel="noopener"
                   aria-label="Email"
@@ -233,12 +239,14 @@
           <h2>{{ t.experiences }}</h2>
           <div class="bento">
             {% for job in site.data.experiences %}
-            <button class="box {{ job.style }} tap acc" aria-expanded="false">
-              <h3>{{ job.title | escape }}</h3>
-              <p>{{ job.period[page.lang] | escape }}</p>
+            <details class="box {{ job.style }} tap acc">
+              <summary>
+                <h3>{{ job.title | escape }}</h3>
+                <span class="sub">{{ job.period[page.lang] | escape }}</span>
+                <span class="sub hint">{{ t.details }}</span>
+              </summary>
               <p class="more">{{ job.detail[page.lang] | escape }}</p>
-              <p class="hint">{{ t.details }}</p>
-            </button>
+            </details>
             {% endfor %}
           </div>
         </div>
@@ -296,15 +304,15 @@
           </div>
           <div class="bento">
             {% for project in site.data.projects %}
-            <button
+            <a
               class="box {{ project.style }} tap pop"
+              href="{{ project.url | relative_url }}"
               data-cat="{{ project.category }}"
-              data-url="{{ project.url }}"
               data-info="{{ project.description[page.lang] | escape }}"
             >
               <h3>{{ project.title | escape }}</h3>
               <p>{{ project.stack | escape }}</p>
-            </button>
+            </a>
             {% endfor %}
           </div>
         </div>

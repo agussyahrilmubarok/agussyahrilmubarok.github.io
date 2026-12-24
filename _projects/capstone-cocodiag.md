@@ -20,6 +20,8 @@ facts:
 - label: Status
   value: Completed capstone project
 cover: /assets/projects/capstone-cocodiag/CocoDiag+Cover.png
+cover_width: 1920
+cover_height: 1080
 ---
 
 ---
@@ -80,15 +82,15 @@ Indonesia is the world's second-largest coconut producer, yet plant diseases can
 ## Demo
 
 <a href="https://youtu.be/mEucYY-vJIk">
-  <img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/Demo+Video.gif" alt="CocoDiag demo: diagnosis flow from camera to result" class="img-fluid rounded d-block mx-auto" />
+  <img width="194" height="395" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/Demo+Video.gif" alt="CocoDiag demo: diagnosis flow from camera to result" class="img-fluid rounded d-block mx-auto" />
 </a>
 
 ### App Screens
 
-<img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/1-Onboarding.png" alt="Onboarding screen, first slide." class="rounded" />
-<img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/2-Camera.png" alt="Camera screen with the capture and gallery buttons." class="rounded" />
-<img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/3-Result.png" alt="Diagnosis result screen showing disease name, confidence, and the info dialog with symptoms and controls." class="rounded" />
-<img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/4-History.png" alt="Diagnosis history list screen." class="rounded" />
+<img width="199" height="405" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/1-Onboarding.png" alt="Onboarding screen, first slide." class="rounded" />
+<img width="199" height="405" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/2-Camera.png" alt="Camera screen with the capture and gallery buttons." class="rounded" />
+<img width="199" height="406" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/3-Result.png" alt="Diagnosis result screen showing disease name, confidence, and the info dialog with symptoms and controls." class="rounded" />
+<img width="201" height="410" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/4-History.png" alt="Diagnosis history list screen." class="rounded" />
 
 ---
 
@@ -165,7 +167,7 @@ The final model was evaluated on a held-out test set of 460 images (80/10/10 spl
 | Leaf Rot          | 0.96      | 1.00   | 0.98 | 168     |
 | Stem Bleeding     | 1.00      | 1.00   | 1.00 | 60      |
 
-<img src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/Training+Curves+and+Confusion+Matrix.png" alt="Training and validation curves, plus the confusion matrix exported from the final notebook." class="img-fluid rounded" />
+<img width="1920" height="1080" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/capstone-cocodiag/Training+Curves+and+Confusion+Matrix.png" alt="Training and validation curves, plus the confusion matrix exported from the final notebook." class="img-fluid rounded" />
 
 > The experiments used different input sizes and evaluation sets (validation vs. test), so the comparison is directional rather than strictly like-for-like.
 

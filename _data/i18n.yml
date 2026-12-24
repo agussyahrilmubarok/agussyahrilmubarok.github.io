@@ -2,7 +2,7 @@ ja:
   title: Agus Syahril Mubarok | ソフトウェアエンジニア
   description: ジャカルタを拠点とするソフトウェアエンジニア、Agus Syahril Mubarokのポートフォリオ。バックエンドとクラウドの職務経歴、学歴、認定資格、制作実績を紹介します。
   hello: はじめまして、Agus Syahril Mubarokと申します。
-  intro: ジャカルタを拠点とするT型ソフトウェアエンジニアです。バックエンドおよびクラウドインフラを専門とし、コンピュータサイエンスへの強い関心を持ちながら、AI分野への取り組みも広げています。
+  intro: ジャカルタを拠点とするT型ソフトウェアエンジニアです。バックエンドとクラウドインフラを専門としています。コンピュータサイエンスに強い関心があり、AI分野にも取り組みの幅を広げています。
   cv: CV
   resume: レジュメ
   playground: Playground
@@ -10,12 +10,12 @@ ja:
   years: 年のソフトウェア業界経験
   projects: 件のプロジェクト
   now: 現在の取り組み
-  now_text: Kratosへのコントリビュートと、Fast CampusでのDevOps学習に取り組みながら、『The DevOps Handbook』と『Systems Performance』を読んでいます。
+  now_text: Kratosへのコントリビューションと、Fast CampusでのDevOps学習に取り組んでいます。また、『The DevOps Handbook』と『Systems Performance』を読んでいます。
   tech: 技術スキル
   pro: ビジネススキル
   pro_list:
   - 問題解決
-  - 技術的なコミュニケーション
+  - テクニカルコミュニケーション
   - 部門横断の連携
   - ドキュメント作成
   - リーダーシップ
@@ -74,12 +74,12 @@ id:
   title: Agus Syahril Mubarok | Software Engineer
   description: 'Portofolio Agus Syahril Mubarok, Software Engineer di Jakarta: pengalaman backend dan cloud, pendidikan, sertifikasi, dan proyek.'
   hello: Halo, saya Agus Syahril Mubarok.
-  intro: Software Engineer berprofil T-shaped yang berbasis di Jakarta, berfokus pada backend dan infrastruktur cloud, memiliki minat besar pada ilmu komputer, serta terus mendalami kecerdasan buatan.
+  intro: Software engineer T-shaped yang berbasis di Jakarta dengan fokus pada backend dan infrastruktur cloud. Saya berminat besar pada ilmu komputer dan terus memperdalam bidang kecerdasan buatan.
   cv: CV
   resume: Resume
   playground: Playground
-  globe: Globe dengan rute koneksi dari Jakarta
-  years: tahun di bidang software
+  globe: Bola dunia dengan rute koneksi dari Jakarta
+  years: tahun di bidang perangkat lunak
   projects: proyek
   now: Saat Ini
   now_text: Berkontribusi pada Kratos, mempelajari DevOps di Fast Campus, serta membaca The DevOps Handbook dan Systems Performance.

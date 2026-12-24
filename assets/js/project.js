@@ -28,18 +28,10 @@ addEventListener("scroll", spy, { passive: true });
 spy();
 // #endregion Table of Contents
 
-// #region Mermaid Diagrams
-const diagrams = document.querySelectorAll("code.language-mermaid");
-if (diagrams.length) {
-  diagrams.forEach((c) => {
-    const d = document.createElement("pre");
-    d.className = "mermaid";
-    d.textContent = c.textContent;
-    (c.closest("div.language-mermaid") || c.parentElement).replaceWith(d);
-  });
-  const s = document.createElement("script");
-  s.src = "https://cdn.jsdelivr.net/npm/mermaid@11.4.1/dist/mermaid.min.js";
-  s.onload = () => mermaid.initialize({ startOnLoad: true, theme: "neutral" });
-  document.head.append(s);
-}
-// #endregion Mermaid Diagrams
+// #region Back Link
+// Return to the language page the visitor came from
+try {
+  const home = sessionStorage.getItem("home");
+  if (home) document.getElementById("back").href = home + "#portfolio";
+} catch (e) {}
+// #endregion Back Link

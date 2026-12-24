@@ -17,19 +17,19 @@
     ja: 2021年12月～2023年11月 · クニンガン · ハイブリッド
   detail:
     en: |-
-      • Developed, tested, and documented RESTful APIs using Java and Golang.
+      • Developed, tested, and documented RESTful APIs using Java and Go.
       • Managed relational SQL databases for backend services.
       • Automated CI/CD pipelines using Docker, Kubernetes, and AWS.
       • Built event-driven microservices using Apache Kafka.
       • Delivered features in Agile/Scrum sprints, participating in code reviews and daily stand-ups.
     id: |-
-      • Mengembangkan, menguji, dan mendokumentasikan RESTful API menggunakan Java dan Golang.
+      • Mengembangkan, menguji, dan mendokumentasikan RESTful API menggunakan Java dan Go.
       • Mengelola database SQL relasional untuk layanan backend.
       • Mengotomatisasi pipeline CI/CD menggunakan Docker, Kubernetes, dan AWS.
       • Membangun microservices event-driven menggunakan Apache Kafka.
       • Merilis fitur dalam sprint Agile/Scrum dengan mengikuti code review dan daily stand-up.
     ja: |-
-      • JavaおよびGolangによるRESTful APIの開発、テスト、ドキュメント作成。
+      • JavaおよびGoによるRESTful APIの開発、テスト、ドキュメント作成。
       • バックエンドサービス向けリレーショナルデータベースの管理。
       • Docker、Kubernetes、AWSを用いたCI/CDパイプラインの自動化。
       • Apache Kafkaを用いたイベント駆動型マイクロサービスの構築。
@@ -53,5 +53,5 @@
     ja: 2016年9月～11月
   detail:
     en: Provided hardware, software, and network support, asset management, and IT rollouts.
-    id: Dukungan hardware, software, dan jaringan, pengelolaan aset, serta implementasi proyek IT.
+    id: Memberikan dukungan hardware, software, dan jaringan, mengelola aset, serta menjalankan implementasi TI.
     ja: ハードウェア、ソフトウェア、ネットワークのサポート、IT資産管理、システム導入を担当。

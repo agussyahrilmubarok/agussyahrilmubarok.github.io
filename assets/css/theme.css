@@ -1,0 +1,55 @@
+/* Theme colors shared by the home page and the project pages */
+/* #region Theme Colors */
+:root {
+  --bg: #0e1020;
+  --card: #191c33;
+  --line: #2b2f50;
+  --ink: #eef0ff;
+  --mute: #a3a8cc;
+  --a: #b7a6ff;
+  --b: #7ee0c3;
+  --c: #ffc58f;
+  --on: #14162a;
+  --focus: #7ee0c3;
+  color-scheme: dark;
+}
+:root.light {
+  --bg: #eef0fb;
+  --card: #fff;
+  --line: #d8dbef;
+  --ink: #191c33;
+  --mute: #565b80;
+  --focus: #3a3f86; /* dark enough to stay visible on light backgrounds */
+  color-scheme: light;
+}
+:root[data-c="ocean"] {
+  --a: #9fd8d6;
+  --b: #b7cdec;
+  --c: #d9d2ee;
+}
+:root[data-c="ocean"]:not(.light) {
+  --bg: #071722;
+  --card: #0f2535;
+  --line: #1e3f56;
+}
+:root[data-c="forest"] {
+  --a: #a9bda0;
+  --b: #d9c9a3;
+  --c: #cfa79a;
+}
+:root[data-c="forest"]:not(.light) {
+  --bg: #0d1712;
+  --card: #17261e;
+  --line: #2b4234;
+}
+:root[data-c="sunset"] {
+  --a: #9aaaf5;
+  --b: #c3b1ee;
+  --c: #ecbccd;
+}
+:root[data-c="sunset"]:not(.light) {
+  --bg: #1b1016;
+  --card: #2b1a23;
+  --line: #4a2d3c;
+}
+/* #endregion Theme Colors */

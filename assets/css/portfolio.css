@@ -1,28 +1,10 @@
-/* #region Theme Colors */
+/* #region Safe Areas */
 :root {
-  --bg: #0e1020;
-  --card: #191c33;
-  --line: #2b2f50;
-  --ink: #eef0ff;
-  --mute: #a3a8cc;
-  --a: #b7a6ff;
-  --b: #7ee0c3;
-  --c: #ffc58f;
-  --on: #14162a;
-  color-scheme: dark;
   box-sizing: border-box;
   padding-top: env(safe-area-inset-top, 0px);
   padding-bottom: env(safe-area-inset-bottom, 0px);
 }
-:root.light {
-  --bg: #eef0fb;
-  --card: #fff;
-  --line: #d8dbef;
-  --ink: #191c33;
-  --mute: #565b80;
-  color-scheme: light;
-}
-/* #endregion Theme Colors */
+/* #endregion Safe Areas */
 
 /* #region Base & Typography */
 * {
@@ -71,7 +53,7 @@ button {
   background: none;
 }
 :focus-visible {
-  outline: 2px solid var(--b);
+  outline: 2px solid var(--focus);
   outline-offset: 3px;
 }
 /* #endregion Base & Typography */
@@ -185,13 +167,25 @@ section {
   transform: translateY(-3px);
   border-color: var(--a);
 }
+.acc summary {
+  display: block;
+  list-style: none;
+  cursor: pointer;
+}
+.acc summary::-webkit-details-marker {
+  display: none;
+}
+.sub {
+  display: block;
+  color: var(--mute);
+}
 .more {
   white-space: pre-line;
-  display: none;
   margin-top: 10px;
 }
-.open .more {
-  display: block;
+/* a.box sets display: block, which would otherwise override [hidden] */
+[hidden] {
+  display: none !important;
 }
 .hint {
   font-size: 0.85rem;
@@ -368,38 +362,6 @@ a.btn {
 }
 /* #endregion Links & Photo */
 
-/* #region Color Palettes */
-:root[data-c="ocean"] {
-  --a: #9fd8d6;
-  --b: #b7cdec;
-  --c: #d9d2ee;
-}
-:root[data-c="ocean"]:not(.light) {
-  --bg: #071722;
-  --card: #0f2535;
-  --line: #1e3f56;
-}
-:root[data-c="forest"] {
-  --a: #a9bda0;
-  --b: #d9c9a3;
-  --c: #cfa79a;
-}
-:root[data-c="forest"]:not(.light) {
-  --bg: #0d1712;
-  --card: #17261e;
-  --line: #2b4234;
-}
-:root[data-c="sunset"] {
-  --a: #9aaaf5;
-  --b: #c3b1ee;
-  --c: #ecbccd;
-}
-:root[data-c="sunset"]:not(.light) {
-  --bg: #1b1016;
-  --card: #2b1a23;
-  --line: #4a2d3c;
-}
-/* #endregion Color Palettes */
 
 /* #region Contact Icons */
 .chips.icons a {

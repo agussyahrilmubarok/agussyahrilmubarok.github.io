@@ -47,12 +47,12 @@ Orders were tracked on paper, which made errors in order management likely and m
 ## Key Features
 
 - **Order Management** - Create and manage customer orders with item details, weight, and service type (regular, express, dry clean).
-- **Laundry Tracking** - Monitor each order through the stages received, washing, drying, ironing, ready for pickup, and completed.
+- **Laundry Tracking** - Monitor each order through each stage: received, washing, drying, ironing, ready for pickup, and completed.
 - **Payment Processing** - Pay by credit/debit card, bank transfer, or e-wallet (GoPay, OVO, Dana, ShopeePay) through Midtrans Snap. Payment callbacks update the order status automatically after a successful payment.
 - **Transaction Reports** - Generate daily, monthly, and custom-range reports covering revenue, order volume, and payment status.
 - **Customer Management** - Maintain a customer database with contact information and order history.
 - **Price List Management** - Configure service types with pricing per kilogram or per item.
-- **User Authentication** - Role-based access control with separate permissions for Admin and Kasir.
+- **User Authentication** - Role-based access control with separate permissions for administrators and cashiers.
 
 ---
 
@@ -118,7 +118,7 @@ Midtrans -&gt; Payment Callback Route -&gt; Controller -&gt; payments / orders
 | Role | Access |
 |---|---|
 | **Admin** | Full access to orders, payments, reports, customer data, price list, and user management |
-| **Kasir** | Operational access to create orders, process payments, update order status, and view reports |
+| **Cashier** (`kasir`) | Operational access to create orders, process payments, update order status, and view reports |
 
 ---
 
@@ -134,7 +134,7 @@ Midtrans -&gt; Payment Callback Route -&gt; Controller -&gt; payments / orders
 
 ## Data Model
 
-Designed with 7 core tables covering users, customers, services, orders, order items, payments, and reporting. All relationships are defined with foreign keys to maintain data integrity.
+The schema has 7 core tables covering users, customers, services, orders, order items, payments, and reporting. All relationships are defined with foreign keys to maintain data integrity.
 
 | Table | Description |
 |---|---|
@@ -146,9 +146,9 @@ Designed with 7 core tables covering users, customers, services, orders, order i
 | `payments` | Payment records with Midtrans transaction details and status |
 | `reports` | Generated report records with summary data |
 
-<img src="{{ site.baseurl }}/assets/projects/mzsamanahlaundry/database-design.png" alt="Amanah Laundry database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
+<img width="1769" height="1032" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/mzsamanahlaundry/database-design.png" alt="Amanah Laundry database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
 
-> View the full ERD on [dbdiagram.io](https://dbdiagram.io) by pasting the DBML below.
+> To view the full ERD, paste the DBML below into [dbdiagram.io](https://dbdiagram.io).
 
 <details>
 <summary>Show DBML schema</summary>

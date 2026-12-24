@@ -37,7 +37,7 @@ Running TOEFL practice exams requires reliable timing, controlled access, and co
 
 ## My Contributions
 
-- Designed a 12-table relational schema covering users, question bank, exam scheduling, sessions, answers, scoring, and payments.
+- Designed a 12-table relational schema covering users, the question bank, exam scheduling, sessions, answers, scoring, and payments.
 - Implemented the CBT interface with a section-by-section flow, timer, and auto-submit on timeout.
 - Built the question bank, including bulk import from Excel and Word files.
 - Implemented the dual scoring system (automatic scoring plus manual review) and the result reports.
@@ -82,9 +82,9 @@ Xendit -&gt; Webhook Route -&gt; Controller -&gt; payments / registrations
 
 ### Exam Flow
 
-1. Student registers and completes a one-time payment via Xendit.
-2. Student selects an available exam slot within the scheduled period.
-3. On exam day, student enters the CBT interface and the timer starts automatically.
+1. The student registers and completes a one-time payment via Xendit.
+2. The student selects an available exam slot within the scheduled period.
+3. On exam day, the student enters the CBT interface and the timer starts automatically.
 4. The system auto-submits when time runs out.
 5. Objective questions are scored automatically, and flagged items go to trainer review.
 6. The final score is published with a section breakdown (Listening, Structure, Reading).
@@ -147,7 +147,7 @@ Xendit -&gt; Webhook Route -&gt; Controller -&gt; payments / registrations
 
 ## Data Model
 
-Designed with 12 tables covering platform users, question bank, exam scheduling, student registrations, exam sessions, answers, scoring, and payments. All relationships are enforced with foreign keys.
+The schema has 12 tables covering platform users, the question bank, exam scheduling, student registrations, exam sessions, answers, scoring, and payments. All relationships are enforced with foreign keys.
 
 | Table | Description |
 |---|---|
@@ -164,9 +164,9 @@ Designed with 12 tables covering platform users, question bank, exam scheduling,
 | `scores` | Final scores per session with a section breakdown |
 | `score_reviews` | Manual review records by trainers for flagged answers |
 
-<img src="{{ site.baseurl }}/assets/projects/mzstoeflcbt/database-design.png" alt="MZS TOEFL CBT database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
+<img width="1683" height="1216" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/mzstoeflcbt/database-design.png" alt="MZS TOEFL CBT database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
 
-> View the full ERD on [dbdiagram.io](https://dbdiagram.io) by pasting the DBML below.
+> To view the full ERD, paste the DBML below into [dbdiagram.io](https://dbdiagram.io).
 
 <details>
 <summary>Show DBML schema</summary>

@@ -24,7 +24,7 @@ facts:
 ## Problem & Goals
 
 ### Problem
-Small and medium retail businesses need a POS system, but running a separate installation for each client is costly to deploy and maintain. A shared platform is only viable if every client's data stays strictly isolated and billing is handled per subscription.
+Small and medium-sized retail businesses need a POS system, but running a separate installation for each client is costly to deploy and maintain. A shared platform is only viable if every client's data stays strictly isolated and billing is handled per subscription.
 
 ### Goals
 - Let each business subscribe and receive its own POS on a dedicated subdomain.
@@ -95,7 +95,7 @@ Each client gets a dedicated subdomain (for example `tokoa.mzs.app` or `tokob.mz
 | Method | Handling |
 |---|---|
 | **Cash** | Recorded directly on the transaction |
-| **Midtrans Snap** | Snap token is created for the payment popup, and the Midtrans callback updates the payment status |
+| **Midtrans Snap** | A Snap token is created for the payment popup, and the Midtrans callback updates the payment status |
 | **BCA Card** | Card payment recorded with its approval code |
 
 ### Key Design Decisions
@@ -143,7 +143,7 @@ Each client gets a dedicated subdomain (for example `tokoa.mzs.app` or `tokob.mz
 |---|---|---|
 | **Superadmin** | Platform | Tenant management, subscription control, platform analytics |
 | **Admin** | Per Tenant | Full access to products, inventory, reports, user management, and settings |
-| **Kasir** | Per Tenant | Cashier transactions, viewing products, and processing payments |
+| **Cashier** (`kasir`) | Per Tenant | Cashier transactions, viewing products, and processing payments |
 
 ---
 
@@ -160,7 +160,7 @@ Each client gets a dedicated subdomain (for example `tokoa.mzs.app` or `tokob.mz
 
 ## Data Model
 
-Designed with two layers: a **platform layer** managing tenants and subscriptions, and a **tenant layer** managing POS operations per client. All relationships are enforced with foreign keys and tenant scoping to protect data integrity and isolation.
+The schema has two layers: a **platform layer** managing tenants and subscriptions, and a **tenant layer** managing POS operations per client. All relationships are enforced with foreign keys and tenant scoping to protect data integrity and isolation.
 
 | Table | Layer | Description |
 |---|---|---|
@@ -176,9 +176,9 @@ Designed with two layers: a **platform layer** managing tenants and subscription
 | `payments` | Tenant | Payment records with Midtrans or BCA card details |
 | `reports` | Tenant | Generated report summaries by date range and type |
 
-<img src="{{ site.baseurl }}/assets/projects/mzspointofsales/database-design.png" alt="MZS Point of Sales database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
+<img width="2351" height="1184" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/mzspointofsales/database-design.png" alt="MZS Point of Sales database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
 
-> View the full ERD on [dbdiagram.io](https://dbdiagram.io) by pasting the DBML below.
+> To view the full ERD, paste the DBML below into [dbdiagram.io](https://dbdiagram.io).
 
 <details>
 <summary>Show DBML schema</summary>

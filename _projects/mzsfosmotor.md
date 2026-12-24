@@ -89,7 +89,7 @@ The application follows the standard Laravel MVC request flow, which keeps the c
 | Role | Access |
 |---|---|
 | **Admin** | Full access to stock, transactions, reports, and user management |
-| **Kasir** | Records sales transactions and views available stock |
+| **Cashier** (`kasir`) | Records sales transactions and views available stock |
 
 ---
 
@@ -104,7 +104,7 @@ The application follows the standard Laravel MVC request flow, which keeps the c
 
 ## Data Model
 
-Designed with 5 core tables covering users, inventory, transactions, and reporting. All relationships are defined with foreign keys to maintain data integrity.
+The schema has 5 core tables covering users, inventory, transactions, and reporting. All relationships are defined with foreign keys to maintain data integrity.
 
 | Table | Description |
 |---|---|
@@ -114,9 +114,9 @@ Designed with 5 core tables covering users, inventory, transactions, and reporti
 | `transaction_items` | Line items linking each transaction to the motorcycles sold |
 | `reports` | Generated report summaries by type and date range |
 
-<img src="{{ site.baseurl }}/assets/projects/mzsfosmotor/database-design.png" alt="FOS Motor database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
+<img width="1508" height="1332" loading="lazy" decoding="async" src="{{ site.baseurl }}/assets/projects/mzsfosmotor/database-design.png" alt="FOS Motor database design ERD" class="img-fluid rounded" onerror="this.style.display='none'" />
 
-> View the full ERD on [dbdiagram.io](https://dbdiagram.io) by pasting the DBML below.
+> To view the full ERD, paste the DBML below into [dbdiagram.io](https://dbdiagram.io).
 
 <details>
 <summary>Show DBML schema</summary>

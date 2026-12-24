@@ -209,7 +209,7 @@ image=&lt;binary&gt;
 
 
 
-> View the full ERD on [dbdiagram.io](https://dbdiagram.io) by pasting the DBML below.
+> To view the full ERD, paste the DBML below into [dbdiagram.io](https://dbdiagram.io).
 
 <details>
 <summary>Show DBML schema</summary>
@@ -346,7 +346,7 @@ Table settings {
 
 ## Lessons Learned
 
-- **Design the contract first.** Defining the API, permissions, and schema upfront made the service boundaries easy to maintain.
+- **Design the contract first.** Defining the API, permissions, and schema up front made the service boundaries easy to maintain.
 - **Treat error handling as a feature.** A review showed how a broad catch-all handler can hide framework-level errors, which is why each status code deserves a dedicated test.
 - **Reactive and asynchronous code needs explicit context propagation.** Thread-local data such as correlation IDs does not follow requests across threads on its own.
 - **Stateless tokens trade control for speed.** They remove lookups, but session lifecycle features such as refresh and revocation must be designed deliberately.

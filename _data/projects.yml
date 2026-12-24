@@ -5,7 +5,7 @@
   url: /projects/biniq/
   description:
     en: An IoT and ML system that automatically sorts organic and inorganic waste, with an Android history app.
-    id: Sistem IoT dan ML yang memilah sampah organik dan anorganik otomatis, dengan aplikasi riwayat Android.
+    id: Sistem IoT dan ML yang memilah sampah organik dan anorganik secara otomatis, dengan aplikasi riwayat Android.
     ja: 有機ごみと無機ごみを自動分別するIoT・機械学習システム。履歴確認用のAndroidアプリ付き。
 - category: ml
   style: w3 fb
@@ -14,7 +14,7 @@
   url: /projects/capstone-cocodiag/
   description:
     en: An Android app that diagnoses coconut plant diseases from a photo, with 98.5% test accuracy.
-    id: Aplikasi Android untuk mendiagnosis penyakit tanaman kelapa dari foto, akurasi uji 98,5%.
+    id: Aplikasi Android untuk mendiagnosis penyakit tanaman kelapa dari foto dengan akurasi uji 98,5%.
     ja: 写真からココヤシの病害を診断するAndroidアプリ。テスト精度は98.5%。
 - category: web
   style: w4
@@ -68,7 +68,7 @@
   url: /projects/mzspointofsales/
   description:
     en: A multi-tenant SaaS POS with inventory, payments, and sales reports.
-    id: POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan.
+    id: POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan penjualan.
     ja: 在庫管理、決済、売上レポートを備えたマルチテナント型SaaS POS。
 - category: web
   style: ''
@@ -77,7 +77,7 @@
   url: /projects/mzsamanahlaundry/
   description:
     en: A laundry management system with order tracking and payments.
-    id: Manajemen laundry dengan pelacakan order dan pembayaran.
+    id: Sistem manajemen laundry dengan pelacakan pesanan dan pembayaran.
     ja: 注文追跡と決済機能を備えたランドリー管理システム。
 - category: web
   style: ''

@@ -152,3 +152,8 @@ press('lang',l);const c=cur;cur=-1;mark(Math.max(c,0))}
       setTheme(st);
       setLang(sl);
       // #endregion Theme, Color & Language Menu
+
+// #region Deep Link
+const at=['#intro','#experiences','#education','#certificate','#portfolio'].indexOf(location.hash);
+if(at>0){deck.scrollLeft=at*deck.clientWidth;mark(at)}
+// #endregion Deep Link

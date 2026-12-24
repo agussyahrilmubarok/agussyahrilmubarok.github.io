@@ -2,7 +2,7 @@
   style: w3 fa
   title: BinIQ
   stack: ESP32 · TensorFlow · Kotlin · Firebase
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/biniq/
   description:
     en: IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app.
     id: Sistem IoT dan ML yang memilah sampah organik dan anorganik otomatis, dengan aplikasi riwayat Android.
@@ -11,7 +11,7 @@
   style: w3 fb
   title: CocoDiag
   stack: Kotlin · TensorFlow · Flask · Google Cloud
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/capstone-cocodiag/
   description:
     en: Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy.
     id: Aplikasi Android untuk mendiagnosis penyakit kelapa dari foto, akurasi uji 98,5%.
@@ -20,7 +20,7 @@
   style: w4
   title: BackerHub
   stack: Go · Vue · PostgreSQL · Docker
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/demo-backerhub/
   description:
     en: Crowdfunding platform with Midtrans and Xendit payments and an admin panel.
     id: Platform crowdfunding dengan pembayaran Midtrans dan Xendit serta panel admin.
@@ -29,7 +29,7 @@
   style: fc
   title: GeoAdmin
   stack: Java · Spring Boot · React
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/demo-geoadmin/
   description:
     en: Geographic data platform with a public map and a permission-based dashboard.
     id: Platform data geografis dengan peta publik dan dashboard berizin.
@@ -56,7 +56,7 @@
   style: ''
   title: TOEFL Course CBT
   stack: PHP · Laravel · MySQL
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/mzstoeflcbt/
   description:
     en: Computer-based test with question bank, timer and scoring.
     id: Ujian berbasis komputer dengan bank soal, timer, dan penilaian.
@@ -65,7 +65,7 @@
   style: ''
   title: MZS Point of Sales
   stack: PHP · Laravel · MySQL
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/mzspointofsales/
   description:
     en: Multi-tenant SaaS POS with inventory, payments and sales reports.
     id: POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan.
@@ -74,7 +74,7 @@
   style: ''
   title: Amanah Laundry
   stack: PHP · Laravel · Midtrans
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/mzsamanahlaundry/
   description:
     en: Laundry management with order tracking and payments.
     id: Manajemen laundry dengan pelacakan order dan pembayaran.
@@ -83,7 +83,7 @@
   style: ''
   title: FOS Motor CMS
   stack: PHP · Laravel · MySQL
-  url: https://github.com/agussyahrilmubarok?tab=repositories
+  url: /projects/mzsfosmotor/
   description:
     en: Motorcycle dealership CMS for stock, sales and reports.
     id: CMS dealer motor untuk stok, penjualan, dan laporan.

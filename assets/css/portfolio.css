@@ -303,7 +303,7 @@ dialog::backdrop {
   right: 16px;
   bottom: calc(86px + env(safe-area-inset-bottom, 0px));
   width: 210px;
-  max-height: 70%;
+  max-height: calc(100% - 110px - env(safe-area-inset-bottom, 0px));
   overflow-y: auto;
   background: var(--card);
   border: 1px solid var(--line);
@@ -318,6 +318,12 @@ dialog::backdrop {
   color: var(--mute);
   font-size: 0.8rem;
   padding: 6px 10px;
+}
+/* Separate the theme, color, and language groups */
+#menu p:not(:first-child) {
+  border-top: 1px solid var(--line);
+  margin-top: 6px;
+  padding-top: 10px;
 }
 #menu button,
 #menu a {

@@ -258,8 +258,9 @@ layout: null
                 class="more"
                 data-id="{{ job.detail.id | escape }}"
                 data-ja="{{ job.detail.ja | escape }}"
-              >{{ job.detail.en | escape }}</p
               >
+                {{ job.detail.en | escape }}
+              </p>
               <p
                 class="hint"
                 data-id="Ketuk untuk detail"
@@ -371,10 +372,9 @@ layout: null
         🌙 Dark</button
       ><button data-id="☀️ Terang" data-ja="☀️ ライト" data-theme-set="light">
         ☀️ Light</button
-      ><button data-color="lavender">🟣 Lavender</button
-      ><button data-color="ocean">🔵 Ocean</button
-      ><button data-color="forest">🟢 Forest</button
-      ><button data-color="sunset">🟠 Sunset</button>
+      ><button data-color="ocean">🔵 Aqua</button
+      ><button data-color="forest">🟢 Sage</button
+      ><button data-color="sunset">🟣 Blue</button>
       <p data-id="Bahasa" data-ja="言語">Language</p>
       <button data-lang="en">🇬🇧 English</button
       ><button data-lang="id">🇮🇩 Indonesia</button

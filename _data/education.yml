@@ -7,8 +7,8 @@
   - en: 'GPA: 3.88 / 4.00'
     id: 'GPA: 3.88 / 4.00'
     ja: 'GPA: 3.88 / 4.00'
-  - en: 'Final project: prototype of a robotic automatic waste classification system with machine learning.'
-    id: 'Tugas akhir: prototipe sistem klasifikasi sampah otomatis berbasis robotika dan machine learning.'
+  - en: 'Final project: Prototype of a robotic automatic waste classification system with machine learning.'
+    id: 'Tugas akhir: Prototipe sistem klasifikasi sampah otomatis berbasis robotika dan machine learning.'
     ja: 卒業研究：機械学習とロボットによるゴミ自動分別システムの試作。
 - style: w6 fc
   title: SMK Pertiwi Kuningan
@@ -16,6 +16,6 @@
   - en: Computer Network Engineering, 2014 – 2017
     id: Teknik Komputer dan Jaringan, 2014 – 2017
     ja: コンピュータネットワーク科 2014～2017年
-  - en: 'Project: design and implementation of an IoT-based smart school system.'
-    id: 'Proyek: perancangan dan implementasi sistem sekolah pintar berbasis IoT.'
+  - en: 'Project: Design and implementation of an IoT-based smart school system.'
+    id: 'Proyek: Perancangan dan implementasi sistem sekolah pintar berbasis IoT.'
     ja: 課題：IoTを使ったスマートスクールシステムの設計と実装。

@@ -20,9 +20,9 @@
   color-scheme: light;
 }
 :root[data-c="ocean"] {
-  --a: #7cc4ff;
-  --b: #6ee7e0;
-  --c: #c4d4ff;
+  --a: #9fd8d6;
+  --b: #b7cdec;
+  --c: #d9d2ee;
 }
 :root[data-c="ocean"]:not(.light) {
   --bg: #071722;
@@ -30,9 +30,9 @@
   --line: #1e3f56;
 }
 :root[data-c="forest"] {
-  --a: #9ddc8b;
-  --b: #e4d77a;
-  --c: #f0b592;
+  --a: #a9bda0;
+  --b: #d9c9a3;
+  --c: #cfa79a;
 }
 :root[data-c="forest"]:not(.light) {
   --bg: #0d1712;
@@ -40,9 +40,9 @@
   --line: #2b4234;
 }
 :root[data-c="sunset"] {
-  --a: #ff9e8a;
-  --b: #ffcf6e;
-  --c: #f5a9d0;
+  --a: #9aaaf5;
+  --b: #c3b1ee;
+  --c: #ecbccd;
 }
 :root[data-c="sunset"]:not(.light) {
   --bg: #1b1016;
@@ -100,9 +100,16 @@ h3 {
   padding: 22px;
 }
 .hero .title {
-  background: var(--a);
-  color: #14162a;
-  border: 0;
+  background: linear-gradient(
+      135deg,
+      color-mix(in srgb, var(--a) 24%, var(--bg)),
+      color-mix(in srgb, var(--b) 8%, var(--bg))
+    )
+    padding-box,
+    linear-gradient(135deg, var(--a), var(--b)) border-box;
+  color: var(--ink);
+  border: 1.5px solid transparent;
+  border-radius: 28px 28px 28px 8px;
   padding: clamp(24px, 5vw, 48px);
 }
 .title h1 {

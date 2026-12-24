@@ -139,7 +139,9 @@ $$("[data-lang]").forEach(
       save("lang", b.dataset.lang);
     }),
 );
+const COLORS = ["ocean", "forest", "sunset"];
 function setColor(v) {
+  if (!COLORS.includes(v)) v = "ocean"; // Aqua is the default
   document.documentElement.dataset.c = v;
   press("color", v);
 }
@@ -152,7 +154,7 @@ $$("[data-color]").forEach(
 );
 let sl = "en",
   st = "light",
-  sc = "forest";
+  sc = "ocean";
 try {
   sc = localStorage.getItem("color") || sc;
 } catch {}

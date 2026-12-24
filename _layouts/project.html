@@ -24,7 +24,8 @@
       // #region Theme (sama dengan halaman utama)
       try {
         var d = document.documentElement;
-        d.dataset.c = localStorage.getItem("color") || "forest";
+        var c = localStorage.getItem("color");
+        d.dataset.c = ["forest", "sunset"].includes(c) ? c : "ocean";
         d.classList.toggle(
           "light",
           (localStorage.getItem("theme") || "light") === "light",

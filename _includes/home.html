@@ -109,8 +109,7 @@
         <div class="wrap">
           <div class="bento">
             <div class="box w4">
-              <h1
-              >{{ t.hello }}</h1>
+              <h1>Agus Syahril Mubarok</h1>
               <p>{{ t.intro }}</p>
               <!-- #region Profile buttons -->
               <a
@@ -135,17 +134,9 @@
               <!-- #endregion Profile buttons -->
             </div>
             <div class="box fa" style="display: grid; place-items: center">
-              <canvas
-                id="hero-anim"
-                role="img"
-                aria-label="{{ t.globe }}"
-                style="
-                  display: block;
-                  width: 100%;
-                  max-width: 300px;
-                  aspect-ratio: 1;
-                "
-              ></canvas>
+              <button id="greet" aria-label="{{ t.hello }}">
+                <span aria-hidden="true" lang="{{ page.lang }}">{{ t.hello }}</span>
+              </button>
             </div>
             <div class="box half fb">
               <div class="big">4+</div>
@@ -361,7 +352,7 @@
     <!-- #endregion Popup -->
     <!-- #region Scripts with cache busting -->
     <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
-    <script src="{{ '/assets/js/hero.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script src="{{ '/assets/js/greeting.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <!-- #endregion Scripts with cache busting -->
   </body>
 </html>

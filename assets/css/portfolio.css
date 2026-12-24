@@ -417,3 +417,30 @@ html:lang(ja) h1 {
   text-wrap: balance;
 }
 /* #endregion Japanese Fonts */
+
+/* #region Greeting */
+#greet {
+  width: 100%;
+  min-height: 180px;
+  font-family: "Bricolage Grotesque", system-ui, sans-serif;
+  font-size: clamp(2.2rem, 4.5vw, 3rem);
+  font-weight: 700;
+}
+#greet span {
+  display: inline-block;
+}
+#greet .in {
+  animation: greet-in 0.3s ease-out;
+}
+@keyframes greet-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #greet .in {
+    animation: none;
+  }
+}
+/* #endregion Greeting */

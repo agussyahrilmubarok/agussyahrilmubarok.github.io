@@ -1,12 +1,11 @@
 ja:
   title: Agus Syahril Mubarok | ソフトウェアエンジニア
   description: ジャカルタを拠点とするソフトウェアエンジニア、Agus Syahril Mubarokのポートフォリオ。バックエンドとクラウドの職務経歴、学歴、認定資格、制作実績を紹介します。
-  hello: はじめまして、Agus Syahril Mubarokと申します。
+  hello: こんにちは
   intro: ジャカルタを拠点とするT型ソフトウェアエンジニアです。バックエンドとクラウドインフラを専門としています。コンピュータサイエンスに強い関心があり、AI分野にも取り組みの幅を広げています。
   cv: CV
   resume: レジュメ
   playground: Playground
-  globe: ジャカルタから各地への接続ルートを示す地球儀
   years: 年のソフトウェア業界経験
   projects: 件のプロジェクト
   now: 現在の取り組み
@@ -38,12 +37,11 @@ ja:
 en:
   title: Agus Syahril Mubarok | Software Engineer
   description: 'Portfolio of Agus Syahril Mubarok, a software engineer based in Jakarta: backend and cloud experience, education, certifications, and projects.'
-  hello: Hi, I’m Agus Syahril Mubarok.
+  hello: Hello
   intro: A T-shaped software engineer based in Jakarta, specializing in backend and cloud infrastructure, with a passion for computer science and a growing focus on artificial intelligence.
   cv: CV
   resume: Resume
   playground: Playground
-  globe: Globe with connection routes from Jakarta
   years: years in software
   projects: projects
   now: Right Now
@@ -75,12 +73,11 @@ en:
 id:
   title: Agus Syahril Mubarok | Software Engineer
   description: 'Portofolio Agus Syahril Mubarok, Software Engineer di Jakarta: pengalaman backend dan cloud, pendidikan, sertifikasi, dan proyek.'
-  hello: Halo, saya Agus Syahril Mubarok.
+  hello: Halo
   intro: Software engineer T-shaped yang berbasis di Jakarta dengan fokus pada backend dan infrastruktur cloud. Saya berminat besar pada ilmu komputer dan terus memperdalam bidang kecerdasan buatan.
   cv: CV
   resume: Resume
   playground: Playground
-  globe: Bola dunia dengan rute koneksi dari Jakarta
   years: tahun di bidang perangkat lunak
   projects: proyek
   now: Saat Ini

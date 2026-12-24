@@ -85,7 +85,7 @@ Community fundraising needs more than a donation button. Campaigns must be revie
 
 <img src="{{ site.baseurl }}/assets/projects/demo-backerhub/Admin-Dashboard-Campaign-Pending.png" alt="Admin list of campaigns pending moderation" class="img-fluid rounded" />
 
-## <img src="{{ site.baseurl }}/assets/projects/demo-backerhub/Admin-Dashboard-Campaign-Detail.png" alt="Admin campaign detail view with approve and reject actions" class="img-fluid rounded" />
+<img src="{{ site.baseurl }}/assets/projects/demo-backerhub/Admin-Dashboard-Campaign-Detail.png" alt="Admin campaign detail view with approve and reject actions" class="img-fluid rounded" />
 
 ## Architecture
 
@@ -408,6 +408,4 @@ Table payment_donations {
 |                       |                                                                                  |
 | --------------------- | -------------------------------------------------------------------------------- |
 | **Source Code**       | [github.com/agussyahrilmubarok/backerhub](https://github.com/agussyahrilmubarok) |
-| **Live Demo**         | [demo.example.com](https://example.com)                                          |
-| **API Documentation** | [docs.example.com](https://example.com)                                          |
 | **Write-up**          | [Medium article](https://medium.com/@agussyahrilmubarok)                         |

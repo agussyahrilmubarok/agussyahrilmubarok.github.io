@@ -302,7 +302,6 @@ Each ViewModel exposes sealed UI states (`Loading`, `Content`, `Error`), and all
 
 |                      |                                                                                          |
 | -------------------- | ---------------------------------------------------------------------------------------- |
-| **Android App**      | [github.com/agussmkertjhaan/TA-Android](https://github.com/agussmkertjhaan/TA-Android)   |
-| **Firmware**         | [github.com/agussmkertjhaan/TA-Firmware](https://github.com/agussmkertjhaan/TA-Firmware) |
-| **Machine Learning** | [github.com/agussmkertjhaan/TA-ML](https://github.com/agussmkertjhaan/TA-ML)             |
-| **Demo Video**       | [Replace with demo link](https://example.com)                                            |
+| **Android App**      | [github.com/agussyahrilmubarok/TA-Android](https://github.com/agussyahrilmubarok/TA-Android)   |
+| **Firmware**         | [github.com/agussyahrilmubarok/TA-Firmware](https://github.com/agussyahrilmubarok/TA-Firmware) |
+| **Machine Learning** | [github.com/agussyahrilmubarok/TA-ML](https://github.com/agussyahrilmubarok/TA-ML)             |

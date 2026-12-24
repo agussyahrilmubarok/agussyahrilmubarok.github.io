@@ -1,0 +1,108 @@
+ja:
+  title: Agus Syahril Mubarok | ソフトウェアエンジニア
+  description: ジャカルタを拠点とするソフトウェアエンジニア、Agus Syahril Mubarokのポートフォリオ。バックエンドとクラウドの職務経歴、学歴、認定資格、制作実績を紹介します。
+  hello: はじめまして、Agus Syahril Mubarokと申します。
+  intro: ジャカルタを拠点とするT型ソフトウェアエンジニアです。バックエンドおよびクラウドインフラを専門とし、コンピュータサイエンスへの強い関心を持ちながら、AI分野への取り組みも広げています。
+  cv: CV
+  resume: レジュメ
+  playground: Playground
+  globe: ジャカルタから各地への接続ルートを示す地球儀
+  years: 年のソフトウェア業界経験
+  projects: 件のプロジェクト
+  now: 現在の取り組み
+  now_text: Kratosへのコントリビュートと、Fast CampusでのDevOps学習に取り組みながら、『The DevOps Handbook』と『Systems Performance』を読んでいます。
+  tech: 技術スキル
+  pro: ビジネススキル
+  pro_list:
+  - 問題解決
+  - 技術的なコミュニケーション
+  - 部門横断の連携
+  - ドキュメント作成
+  - リーダーシップ
+  contact: 連絡先
+  experiences: 職務経歴
+  details: タップして詳細を表示
+  education: 学歴
+  certificates: 認定資格
+  portfolio: 制作実績
+  all: すべて
+  introduction: 自己紹介
+  settings: 設定
+  theme: テーマ
+  dark: ダーク
+  light: ライト
+  language: 言語
+  more: 詳しく見る
+  close: 閉じる
+en:
+  title: Agus Syahril Mubarok | Software Engineer
+  description: 'Portfolio of Agus Syahril Mubarok, a software engineer based in Jakarta: backend and cloud experience, education, certifications, and projects.'
+  hello: Hi, I’m Agus Syahril Mubarok.
+  intro: A T-shaped software engineer based in Jakarta, specializing in backend and cloud infrastructure, with a passion for computer science and a growing focus on artificial intelligence.
+  cv: CV
+  resume: Resume
+  playground: Playground
+  globe: Globe with connection routes from Jakarta
+  years: years in software
+  projects: projects
+  now: Right Now
+  now_text: Contributing to Kratos, studying DevOps at Fast Campus, and reading The DevOps Handbook and Systems Performance.
+  tech: Technical Skills
+  pro: Professional Skills
+  pro_list:
+  - Problem Solving
+  - Technical Communication
+  - Cross-team Collaboration
+  - Documentation
+  - Leadership
+  contact: Contact
+  experiences: Experience
+  details: Tap for details
+  education: Education
+  certificates: Certifications
+  portfolio: Portfolio
+  all: All
+  introduction: Introduction
+  settings: Settings
+  theme: Theme
+  dark: Dark
+  light: Light
+  language: Language
+  more: Read more
+  close: Close
+id:
+  title: Agus Syahril Mubarok | Software Engineer
+  description: 'Portofolio Agus Syahril Mubarok, Software Engineer di Jakarta: pengalaman backend dan cloud, pendidikan, sertifikasi, dan proyek.'
+  hello: Halo, saya Agus Syahril Mubarok.
+  intro: Software Engineer berprofil T-shaped yang berbasis di Jakarta, berfokus pada backend dan infrastruktur cloud, memiliki minat besar pada ilmu komputer, serta terus mendalami kecerdasan buatan.
+  cv: CV
+  resume: Resume
+  playground: Playground
+  globe: Globe dengan rute koneksi dari Jakarta
+  years: tahun di bidang software
+  projects: proyek
+  now: Saat Ini
+  now_text: Berkontribusi pada Kratos, mempelajari DevOps di Fast Campus, serta membaca The DevOps Handbook dan Systems Performance.
+  tech: Keahlian Teknis
+  pro: Keahlian Profesional
+  pro_list:
+  - Pemecahan Masalah
+  - Komunikasi Teknis
+  - Kolaborasi Lintas Tim
+  - Dokumentasi
+  - Kepemimpinan
+  contact: Kontak
+  experiences: Pengalaman
+  details: Ketuk untuk melihat detail
+  education: Pendidikan
+  certificates: Sertifikasi
+  portfolio: Portofolio
+  all: Semua
+  introduction: Perkenalan
+  settings: Pengaturan
+  theme: Tema
+  dark: Gelap
+  light: Terang
+  language: Bahasa
+  more: Selengkapnya
+  close: Tutup

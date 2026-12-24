@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-c="ocean">
   <head>
     <meta charset="utf-8" />
     <meta
@@ -21,15 +21,12 @@
     />
     <!-- #endregion SEO -->
     <script>
-      // #region Theme (sama dengan halaman utama)
+      // #region Theme (same as the home page)
       try {
         var d = document.documentElement;
         var c = localStorage.getItem("color");
-        d.dataset.c = ["forest", "sunset"].includes(c) ? c : "ocean";
-        d.classList.toggle(
-          "light",
-          (localStorage.getItem("theme") || "light") === "light",
-        );
+        if (c === "forest" || c === "sunset") d.dataset.c = c;
+        d.classList.toggle("light", localStorage.getItem("theme") === "light");
       } catch (e) {}
       // #endregion Theme
     </script>

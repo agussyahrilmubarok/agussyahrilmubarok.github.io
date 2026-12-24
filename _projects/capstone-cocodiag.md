@@ -339,7 +339,7 @@ forum/{postId}
 
 |                        |                                                                                    |
 | ---------------------- | ---------------------------------------------------------------------------------- |
-| **Source Code**        | [github.com/agussmkertjhaan/CocoDiag](https://github.com/agussmkertjhaan/CocoDiag) |
+| **Source Code**        | [github.com/agussyahrilmubarok/CocoDiag](https://github.com/agussyahrilmubarok/CocoDiag) |
 | **Backend Repository** | [github.com/AffandraF/cocodiag-api](https://github.com/AffandraF/cocodiag-api)     |
 | **Demo Video**         | [youtu.be/mEucYY-vJIk](https://youtu.be/mEucYY-vJIk)                               |
-| **Project Overview**   | [CocoDiag README](https://github.com/agussmkertjhaan/CocoDiag#readme)              |
+| **Project Overview**   | [CocoDiag README](https://github.com/agussyahrilmubarok/CocoDiag#readme)              |

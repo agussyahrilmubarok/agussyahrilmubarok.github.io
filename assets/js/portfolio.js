@@ -77,12 +77,7 @@ $$("#filter button").forEach(
 );
 // #endregion Cards, Popup & Filter
 
-// #region Translations
-// Teks Inggris ada di HTML, terjemahan di atribut data-id dan data-ja
-const texts = $$("[data-id]");
-texts.forEach((e) => (e.dataset.en = e.textContent));
-const infos = $$("[data-info]");
-infos.forEach((e) => (e.dataset.infoEn = e.dataset.info));
+// #region Storage
 const save = (k, v) => {
   try {
     localStorage.setItem(k, v);
@@ -92,20 +87,7 @@ const press = (a, v) =>
   $$(`[data-${a}]`).forEach((b) =>
     b.setAttribute("aria-pressed", b.getAttribute("data-" + a) === v),
   );
-function setLang(l) {
-  if (l !== "id" && l !== "ja") l = "en";
-  document.documentElement.lang = l;
-  texts.forEach((e) => (e.textContent = e.dataset[l]));
-  infos.forEach(
-    (e) =>
-      (e.dataset.info = e.dataset["info" + l[0].toUpperCase() + l.slice(1)]),
-  );
-  press("lang", l);
-  const c = cur;
-  cur = -1;
-  mark(Math.max(c, 0));
-}
-// #endregion Translations
+// #endregion Storage
 
 // #region Theme, Color & Language Menu
 function setTheme(v) {
@@ -132,12 +114,19 @@ $$("[data-theme-set]").forEach(
       save("theme", b.dataset.themeSet);
     }),
 );
-$$("[data-lang]").forEach(
-  (b) =>
-    (b.onclick = () => {
-      setLang(b.dataset.lang);
-      save("lang", b.dataset.lang);
-    }),
+// Each language has its own page; remember the choice and keep the current section
+const sections = [
+  "#intro",
+  "#experiences",
+  "#education",
+  "#certificate",
+  "#portfolio",
+];
+$$("[data-lang]").forEach((a) =>
+  a.addEventListener("click", () => {
+    save("lang", a.dataset.lang);
+    a.hash = sections[Math.max(cur, 0)];
+  }),
 );
 const COLORS = ["ocean", "forest", "sunset"];
 function setColor(v) {
@@ -152,31 +141,14 @@ $$("[data-color]").forEach(
       save("color", b.dataset.color);
     }),
 );
-let sl = "en",
-  st = "light",
-  sc = "ocean";
-try {
-  sc = localStorage.getItem("color") || sc;
-} catch {}
-try {
-  sl = localStorage.getItem("lang") || sl;
-  st = localStorage.getItem("theme") || st;
-} catch {}
-setColor(sc);
-setTheme(st);
-setLang(sl);
+// The inline script in <head> has already applied the saved preferences
+const root = document.documentElement;
+setColor(root.dataset.c);
+setTheme(root.classList.contains("light") ? "light" : "dark");
 // #endregion Theme, Color & Language Menu
 
 // #region Deep Link
-const at = [
-  "#intro",
-  "#experiences",
-  "#education",
-  "#certificate",
-  "#portfolio",
-].indexOf(location.hash);
-if (at > 0) {
-  deck.scrollLeft = at * deck.clientWidth;
-  mark(at);
-}
+const at = sections.indexOf(location.hash);
+if (at > 0) deck.scrollLeft = at * deck.clientWidth;
+mark(Math.max(at, 0));
 // #endregion Deep Link

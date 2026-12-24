@@ -1,0 +1,356 @@
+{% assign t = site.data.i18n[page.lang] %}
+<!doctype html>
+
+<html lang="{{ page.lang }}" data-c="ocean">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+      name="viewport"
+    />
+    <!-- #region Theme and language preference (runs before first paint) -->
+    <script>
+      try {
+        {% if page.url == "/" %}// Japanese is the default; honor a language the visitor picked earlier
+        var l = localStorage.getItem("lang");
+        if (l === "en" || l === "id") location.replace("/" + l + "/" + location.hash);
+        {% endif %}var d = document.documentElement;
+        var c = localStorage.getItem("color");
+        if (c === "forest" || c === "sunset") d.dataset.c = c;
+        d.classList.toggle("light", localStorage.getItem("theme") === "light");
+      } catch (e) {}
+    </script>
+    <!-- #endregion Theme and language preference -->
+    <!-- #region SEO -->
+    <title>{{ t.title }}</title>
+    <meta name="theme-color" content="#071722" />
+    <meta
+      content="{{ t.description }}"
+      name="description"
+    />
+    <link href="{{ page.url | absolute_url }}" rel="canonical" />
+    <link rel="alternate" hreflang="ja" href="{{ '/' | absolute_url }}" />
+    <link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}" />
+    <link rel="alternate" hreflang="id" href="{{ '/id/' | absolute_url }}" />
+    <link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}" />
+    <link
+      href="https://agussyahrilmubarok.github.io/assets/ico/favicon.ico"
+      rel="icon"
+      sizes="any"
+    />
+    <link
+      href="https://agussyahrilmubarok.github.io/assets/ico/favicon-32x32.png"
+      rel="icon"
+      sizes="32x32"
+      type="image/png"
+    />
+    <link
+      href="https://agussyahrilmubarok.github.io/assets/ico/apple-touch-icon.png"
+      rel="apple-touch-icon"
+      sizes="180x180"
+    />
+    <link
+      href="https://agussyahrilmubarok.github.io/assets/ico/site.webmanifest"
+      rel="manifest"
+    />
+    <meta content="website" property="og:type" />
+    <meta
+      content="{{ t.title }}"
+      property="og:title"
+    />
+    <meta
+      content="{{ t.description }}"
+      property="og:description"
+    />
+    <meta content="{{ page.url | absolute_url }}" property="og:url" />
+    <meta
+      content="https://agussyahrilmubarok.github.io/assets/ico/android-chrome-512x512.png"
+      property="og:image"
+    />
+    <meta content="summary" name="twitter:card" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Agus Syahril Mubarok",
+        "jobTitle": "Software Engineer",
+        "url": "https://agussyahrilmubarok.github.io/",
+        "sameAs": [
+          "https://github.com/agussyahrilmubarok",
+          "https://www.linkedin.com/in/agus-syahril-mubarok",
+          "https://medium.com/@agussyahrilmubarok"
+        ]
+      }
+    </script>
+    <!-- #endregion SEO -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Figtree:wght@400;600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- #region Stylesheet with cache busting -->
+    <link
+      rel="stylesheet"
+      href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}"
+    />
+    <!-- #endregion Stylesheet with cache busting -->
+  </head>
+  <body>
+    <main id="deck">
+      <!-- #region Introduction -->
+      <section aria-label="Introduction" id="intro">
+        <div class="wrap">
+          <div class="bento">
+            <div class="box w4">
+              <h1
+              >{{ t.hello }}</h1>
+              <p>{{ t.intro }}</p>
+              <!-- #region Profile buttons -->
+              <a
+                class="btn"
+                href="https://agussyahrilmubarok.github.io/assets/cv.pdf"
+                rel="noopener"
+                target="_blank"
+                >{{ t.cv }}</a
+              ><a
+                class="btn"
+                href="https://agussyahrilmubarok.github.io/assets/resume.pdf"
+                rel="noopener"
+                target="_blank"
+                >{{ t.resume }}</a
+              ><a
+                class="btn"
+                href="https://agussyahrilmubarok.github.io/playground"
+                rel="noopener"
+                target="_blank"
+                >{{ t.playground }}</a
+              >
+              <!-- #endregion Profile buttons -->
+            </div>
+            <div class="box fa" style="display: grid; place-items: center">
+              <canvas
+                id="hero-anim"
+                role="img"
+                aria-label="{{ t.globe }}"
+                style="
+                  display: block;
+                  width: 100%;
+                  max-width: 300px;
+                  aspect-ratio: 1;
+                "
+              ></canvas>
+            </div>
+            <div class="box half fb">
+              <div class="big">4+</div>
+              <p>{{ t.years }}</p>
+            </div>
+            <div class="box half fc">
+              <div class="big">10+</div>
+              <p>{{ t.projects }}</p>
+            </div>
+            <div class="box">
+              <h3>{{ t.now }}</h3>
+              <p>{{ t.now_text }}</p>
+            </div>
+            <div class="box w4">
+              <h3>{{ t.tech }}</h3>
+              <div class="chips">
+                <span>Go</span>
+                <span>Java</span>
+                <span>Spring</span>
+                <span>TypeScript</span>
+                <span>React</span>
+                <span>Python</span>
+                <span>PostgreSQL</span>
+                <span>Redis</span>
+                <span>Kafka</span>
+                <span>Docker</span>
+                <span>Kubernetes</span>
+                <span>Networking</span>
+                <span>AWS</span>
+                <span>TensorFlow</span>
+              </div>
+              <h3
+                style="margin-top: 20px"
+              >{{ t.pro }}</h3>
+              <!-- #region Professional skills -->
+              <div class="chips">
+                {% for skill in t.pro_list %}<span>{{ skill }}</span>{% endfor %}
+              </div>
+              <!-- #endregion Professional skills -->
+            </div>
+            <div class="box">
+              <h3>{{ t.contact }}</h3>
+              <div class="chips icons">
+                <a
+                  href="mailto:mrschwartx@gmail.com"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Email"
+                  title="Email"
+                  ><i class="ic-email" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://github.com/agussyahrilmubarok"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="GitHub"
+                  title="GitHub"
+                  ><i class="ic-github" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://www.linkedin.com/in/agus-syahril-mubarok"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                  ><i class="ic-linkedin" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://medium.com/@agussyahrilmubarok"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Medium"
+                  title="Medium"
+                  ><i class="ic-medium" aria-hidden="true"></i
+                ></a>
+                <a
+                  href="https://twitter.com/mrschwartx"
+                  target="_blank"
+                  rel="noopener"
+                  aria-label="Twitter"
+                  title="Twitter"
+                  ><i class="ic-twitter" aria-hidden="true"></i
+                ></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Introduction -->
+      <!-- #region Experiences -->
+      <section aria-label="Experiences" id="experiences">
+        <div class="wrap">
+          <h2>{{ t.experiences }}</h2>
+          <div class="bento">
+            {% for job in site.data.experiences %}
+            <button class="box {{ job.style }} tap acc" aria-expanded="false">
+              <h3>{{ job.title | escape }}</h3>
+              <p>{{ job.period[page.lang] | escape }}</p>
+              <p class="more">{{ job.detail[page.lang] | escape }}</p>
+              <p class="hint">{{ t.details }}</p>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Experiences -->
+      <!-- #region Education -->
+      <section aria-label="Education" id="education">
+        <div class="wrap">
+          <h2>{{ t.education }}</h2>
+          <div class="bento">
+            {% for school in site.data.education %}
+            <div class="box {{ school.style }}">
+              <h3>{{ school.title | escape }}</h3>
+              {% for line in school.lines %}
+              <p>{{ line[page.lang] | escape }}</p>
+              {% endfor %}
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Education -->
+      <!-- #region Certificate -->
+      <section aria-label="Certificate" id="certificate">
+        <div class="wrap">
+          <h2>{{ t.certificates }}</h2>
+          <div class="bento">
+            {% for cert in site.data.certificates %} {% if cert.url != "" %}<a
+              class="box tap"
+              href="{{ cert.url }}"
+              target="_blank"
+              rel="noopener"
+              ><h3>{{ cert.title | escape }}</h3>
+              <p>{{ cert.issuer | escape }} ↗</p></a
+            >
+            {% else %}
+            <div class="box">
+              <h3>{{ cert.title | escape }}</h3>
+              <p>{{ cert.issuer | escape }}</p>
+            </div>
+            {% endif %} {% endfor %}
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Certificate -->
+      <!-- #region Portfolio -->
+      <section aria-label="Portfolio" id="portfolio">
+        <div class="wrap">
+          <h2>{{ t.portfolio }}</h2>
+          <div class="chips" id="filter" style="margin: 0 0 16px">
+            <button aria-pressed="true" data-f="all">{{ t.all }}</button
+            ><button aria-pressed="false" data-f="web">Web</button
+            ><button aria-pressed="false" data-f="backend">Backend</button
+            ><button aria-pressed="false" data-f="ml">ML &amp; Android</button>
+          </div>
+          <div class="bento">
+            {% for project in site.data.projects %}
+            <button
+              class="box {{ project.style }} tap pop"
+              data-cat="{{ project.category }}"
+              data-url="{{ project.url }}"
+              data-info="{{ project.description[page.lang] | escape }}"
+            >
+              <h3>{{ project.title | escape }}</h3>
+              <p>{{ project.stack | escape }}</p>
+            </button>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Portfolio -->
+    </main>
+    <!-- #region Navigation Bar -->
+    <nav id="nav">
+      <button>👋 {{ t.introduction }}</button
+      ><button>💼 {{ t.experiences }}</button
+      ><button>🎓 {{ t.education }}</button
+      ><button>🏅 {{ t.certificates }}</button
+      ><button>🗂️ {{ t.portfolio }}</button
+      ><button aria-expanded="false" aria-label="{{ t.settings }}" id="more">⚙️</button>
+    </nav>
+    <!-- #endregion Navigation Bar -->
+    <!-- #region Settings Menu -->
+    <div hidden="" id="menu">
+      <p>{{ t.theme }}</p>
+      <button data-theme-set="dark">🌙 {{ t.dark }}</button
+      ><button data-theme-set="light">☀️ {{ t.light }}</button
+      ><button data-color="ocean">🔵 Aqua</button
+      ><button data-color="forest">🟢 Sage</button
+      ><button data-color="sunset">🟣 Blue</button>
+      <p>{{ t.language }}</p>
+      {% assign langs = "ja|/|🇯🇵 日本語,en|/en/|🇬🇧 English,id|/id/|🇮🇩 Indonesia" | split: "," %}
+      {% for item in langs %}{% assign p = item | split: "|" %}<a href="{{ p[1] | relative_url }}" data-lang="{{ p[0] }}" hreflang="{{ p[0] }}" lang="{{ p[0] }}"{% if page.lang == p[0] %} aria-current="true"{% endif %}>{{ p[2] }}</a>{% endfor %}
+    </div>
+    <!-- #endregion Settings Menu -->
+    <!-- #region Popup -->
+    <dialog id="dlg">
+      <h3 id="dt"></h3>
+      <p class="mute" id="di"></p>
+      <form method="dialog">
+        <a
+          class="btn"
+          id="dl"
+          rel="noopener"
+          >{{ t.more }}</a
+        ><button class="btn">{{ t.close }}</button>
+      </form>
+    </dialog>
+    <!-- #endregion Popup -->
+    <!-- #region Scripts with cache busting -->
+    <script src="{{ '/assets/js/portfolio.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <script src="{{ '/assets/js/hero.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+    <!-- #endregion Scripts with cache busting -->
+  </body>
+</html>

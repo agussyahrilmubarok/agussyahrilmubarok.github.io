@@ -28,22 +28,18 @@
     return [x, Y * k - z * n, Y * n + z * k];
   }
 
-  function drawGlobe(x, t) {
-    const R = 112,
-      ay = -1.85 + Math.sin(t * 0.35) * 1.3;
-    const v = (la, lo, h = 1) => {
-      la *= Math.PI / 180;
-      lo *= Math.PI / 180;
-      return [
-        h * Math.cos(la) * Math.sin(lo),
-        h * Math.sin(la),
-        h * Math.cos(la) * Math.cos(lo),
-      ];
-    };
-    const P = (p) => {
-      const q = rot(p, ay, 0.25);
-      return [150 + q[0] * R, 150 - q[1] * R, q[2]];
-    };
+  const v = (la, lo, h = 1) => {
+    la *= Math.PI / 180;
+    lo *= Math.PI / 180;
+    return [
+      h * Math.cos(la) * Math.sin(lo),
+      h * Math.sin(la),
+      h * Math.cos(la) * Math.cos(lo),
+    ];
+  };
+
+  // The dot grid and land/sea lookup are computed once, not on every frame
+  const DOTS = (() => {
     // rough continent shapes: [latitude, longitude, latitude radius, longitude radius]
     const land = [
       [50, -100, 22, 35],
@@ -64,11 +60,7 @@
       [-25, 134, 12, 18],
       [72, -40, 10, 18],
     ];
-    x.globalAlpha = 0.25;
-    x.beginPath();
-    x.arc(150, 150, R, 0, TAU);
-    x.stroke();
-    x.globalAlpha = 1;
+    const dots = [];
     for (let la = -75; la <= 78; la += 4) {
       const n = Math.max(1, Math.round(90 * Math.cos((la * Math.PI) / 180)));
       for (let i = 0; i < n; i++) {
@@ -76,9 +68,27 @@
         const on = land.some(
           ([a, o, h, w]) => ((la - a) / h) ** 2 + ((lo - o) / w) ** 2 < 1,
         );
-        const [a, b, z] = P(v(la, lo));
-        if (z > 0) dot(x, a, b, on ? 1.8 : 0.7, on ? 0.35 + z * 0.65 : 0.2);
+        dots.push([v(la, lo), on]);
       }
+    }
+    return dots;
+  })();
+
+  function drawGlobe(x, t) {
+    const R = 112,
+      ay = -1.85 + Math.sin(t * 0.35) * 1.3;
+    const P = (p) => {
+      const q = rot(p, ay, 0.25);
+      return [150 + q[0] * R, 150 - q[1] * R, q[2]];
+    };
+    x.globalAlpha = 0.25;
+    x.beginPath();
+    x.arc(150, 150, R, 0, TAU);
+    x.stroke();
+    x.globalAlpha = 1;
+    for (const [p, on] of DOTS) {
+      const [a, b, z] = P(p);
+      if (z > 0) dot(x, a, b, on ? 1.8 : 0.7, on ? 0.35 + z * 0.65 : 0.2);
     }
     const jkt = [-6, 107];
     [
@@ -119,35 +129,53 @@
     }
   }
 
-  function animate(cv, fn, getColor) {
+  function animate(cv, fn) {
     const x = cv.getContext("2d"),
-      reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    let visible = true;
-    new IntersectionObserver((e) => (visible = e[0].isIntersecting)).observe(
-      cv,
-    );
-    const frame = (ms) => {
-      if (visible && cv.clientWidth) {
-        const s = Math.round(cv.clientWidth * (devicePixelRatio || 1));
-        if (cv.width !== s || cv.height !== s) cv.width = cv.height = s;
-        x.setTransform(s / 300, 0, 0, s / 300, 0, 0);
-        x.clearRect(0, 0, 300, 300);
-        x.fillStyle = x.strokeStyle = getColor();
-        x.lineWidth = 1;
-        x.save();
-        fn(x, reducedMotion ? 4 : ms / 1000);
-        x.restore();
-      }
-      requestAnimationFrame(frame);
+      motion = matchMedia("(prefers-reduced-motion: reduce)");
+    let visible = true,
+      color = "",
+      id = 0;
+    const readColor = () =>
+      (color =
+        getComputedStyle(cv).getPropertyValue("--on").trim() || "#eef0ff");
+    const draw = (ms) => {
+      if (!cv.clientWidth) return;
+      const s = Math.round(cv.clientWidth * (devicePixelRatio || 1));
+      if (cv.width !== s) cv.width = cv.height = s;
+      x.setTransform(s / 300, 0, 0, s / 300, 0, 0);
+      x.clearRect(0, 0, 300, 300);
+      x.fillStyle = x.strokeStyle = color;
+      x.lineWidth = 1;
+      x.save();
+      fn(x, motion.matches ? 4 : ms / 1000);
+      x.restore();
     };
-    requestAnimationFrame(frame);
+    const frame = (ms) => {
+      draw(ms);
+      id = requestAnimationFrame(frame);
+    };
+    // Loop only while visible and motion is allowed; otherwise draw one still frame
+    const update = () => {
+      cancelAnimationFrame(id);
+      if (motion.matches) draw(0);
+      else if (visible) id = requestAnimationFrame(frame);
+    };
+    readColor();
+    new IntersectionObserver((e) => {
+      visible = e[0].isIntersecting;
+      update();
+    }).observe(cv);
+    new ResizeObserver(update).observe(cv);
+    // Re-read the color only when the theme or palette changes
+    new MutationObserver(() => {
+      readColor();
+      update();
+    }).observe(document.documentElement, {
+      attributeFilter: ["class", "data-c"],
+    });
+    motion.addEventListener("change", update);
   }
 
-  const cv = document.getElementById("hero-anim");
-  animate(
-    cv,
-    drawGlobe,
-    () => getComputedStyle(cv).getPropertyValue("--on").trim() || "#14162a",
-  );
+  animate(document.getElementById("hero-anim"), drawGlobe);
 })();
 // #endregion Globe animation for the hero box

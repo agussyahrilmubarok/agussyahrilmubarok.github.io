@@ -71,23 +71,6 @@ Community and local-government organizations often keep location data, such as p
 
 ---
 
-## Product Walkthrough
-
-<video controls poster="https://placehold.co/860x480?text=GeoAdmin+Walkthrough+Video" class="img-fluid rounded" title="GeoAdmin walkthrough" aria-label="Screen recording that shows a visitor exploring the public map, then an administrator signing in, creating a place, and drawing its geometry">
-  <source src="/assets/videos/geoadmin-walkthrough.mp4" type="video/mp4" />
-  Your browser does not support the video tag.
-</video>
-
-
-
-
-
-
-
-
-
----
-
 ## Architecture
 
 
@@ -388,6 +371,4 @@ Table settings {
 |                       |                                                                                 |
 | --------------------- | ------------------------------------------------------------------------------- |
 | **Source Code**       | [github.com/agussyahrilmubarok/GeoAdmin](https://github.com/agussyahrilmubarok) |
-| **Live Demo**         | [demo.example.com](https://example.com)                                         |
-| **API Documentation** | [docs.example.com](https://example.com)                                         |
 | **Write-up**          | [Medium article](https://medium.com/@agussyahrilmubarok)                        |

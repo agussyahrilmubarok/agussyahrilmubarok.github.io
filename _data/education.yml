@@ -1,21 +1,21 @@
 - style: w6 fa
   title: Universitas Islam Al-Ihya Kuningan
   lines:
-  - en: Computer Science – Informatics, 2020 – 2024
-    id: Ilmu Komputer – Informatika, 2020 – 2024
-    ja: 情報学（コンピュータサイエンス）2020～2024年
+  - en: Computer Science (Informatics), 2020 – 2024
+    id: Ilmu Komputer (Informatika), 2020 – 2024
+    ja: 情報学（コンピュータサイエンス）専攻　2020年～2024年
   - en: 'GPA: 3.88 / 4.00'
     id: 'GPA: 3.88 / 4.00'
     ja: 'GPA: 3.88 / 4.00'
-  - en: 'Final project: Prototype of a robotic automatic waste classification system with machine learning.'
-    id: 'Tugas akhir: Prototipe sistem klasifikasi sampah otomatis berbasis robotika dan machine learning.'
-    ja: 卒業研究：機械学習とロボットによるゴミ自動分別システムの試作。
+  - en: 'Final project: A prototype of an automated robotic waste-sorting system powered by machine learning.'
+    id: 'Tugas akhir: Prototipe sistem pemilahan sampah otomatis berbasis robotika dan machine learning.'
+    ja: 卒業研究：機械学習とロボット技術を活用したごみ自動分別システムの試作。
 - style: w6 fc
   title: SMK Pertiwi Kuningan
   lines:
   - en: Computer Network Engineering, 2014 – 2017
     id: Teknik Komputer dan Jaringan, 2014 – 2017
-    ja: コンピュータネットワーク科 2014～2017年
+    ja: コンピュータネットワーク科　2014年～2017年
   - en: 'Project: Design and implementation of an IoT-based smart school system.'
     id: 'Proyek: Perancangan dan implementasi sistem sekolah pintar berbasis IoT.'
-    ja: 課題：IoTを使ったスマートスクールシステムの設計と実装。
+    ja: 課題制作：IoTを活用したスマートスクールシステムの設計と実装。

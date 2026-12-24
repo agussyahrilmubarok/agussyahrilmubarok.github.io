@@ -1,160 +1,1115 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<!-- ========== SEO ========== -->
-<title>Agus Syahril Mubarok | Software Engineer</title>
-<meta name="description" content="Portfolio of Agus Syahril Mubarok, Software Engineer in Jakarta: backend and cloud experience, education, certifications and projects.">
-<link rel="canonical" href="https://agussyahrilmubarok.github.io/">
-<link rel="icon" href="https://agussyahrilmubarok.github.io/assets/android-chrome-512x512.png">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Agus Syahril Mubarok | Software Engineer">
-<meta property="og:description" content="Portfolio of Agus Syahril Mubarok, Software Engineer in Jakarta: backend and cloud experience, education, certifications and projects.">
-<meta property="og:url" content="https://agussyahrilmubarok.github.io/">
-<meta property="og:image" content="https://agussyahrilmubarok.github.io/assets/about/profile.jpg">
-<meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Agus Syahril Mubarok", "jobTitle": "Software Engineer", "url": "https://agussyahrilmubarok.github.io/", "image": "https://agussyahrilmubarok.github.io/assets/about/profile.jpg", "sameAs": ["https://github.com/agussyahrilmubarok", "https://www.linkedin.com/in/agus-syahril-mubarok", "https://medium.com/@agussyahrilmubarok"]}</script>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
-<style>
-/* ============================================================
-   1. WARNA TEMA
-   Variabel warna untuk mode gelap (default) dan terang.
-   ============================================================ */
-:root{--bg:#0e1020;--card:#191c33;--line:#2b2f50;--ink:#eef0ff;--mute:#a3a8cc;--a:#b7a6ff;--b:#7ee0c3;--c:#ffc58f;--on:#14162a;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root.light{--bg:#eef0fb;--card:#fff;--line:#d8dbef;--ink:#191c33;--mute:#565b80;color-scheme:light}
-/* ============================================================
-   2. DASAR & TIPOGRAFI
-   Reset, font, judul, dan tombol.
-   ============================================================ */
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{height:100%;overflow:hidden}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif}
-h1,h2,h3,.big{font-family:'Bricolage Grotesque',system-ui,sans-serif;line-height:1.15}
-h1{font-size:clamp(2.2rem,6vw,4rem)}h2{font-size:clamp(1.8rem,4vw,2.6rem);margin-bottom:16px}h3{font-size:1.2rem}
-button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
-:focus-visible{outline:2px solid var(--b);outline-offset:3px}
-/* ============================================================
-   3. HALAMAN GESER
-   Lima bagian berjajar, digeser kanan-kiri (scroll snap).
-   ============================================================ */
-#deck{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
-section{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;padding:28px 18px 130px}
-/* ============================================================
-   4. BENTO GRID
-   Grid 6 kolom. w3, w4, w6 mengatur lebar kotak.
-   ============================================================ */
-.wrap{max-width:1000px;margin:auto}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
-.box{grid-column:span 2;background:var(--card);border:1px solid var(--line);border-radius:26px;padding:22px;text-align:left}
-.w3{grid-column:span 3}.w4{grid-column:span 4}.w6{grid-column:span 6}
-.fa,.fb,.fc{color:var(--on);border:0}.fa{background:var(--a)}.fb{background:var(--b)}.fc{background:var(--c)}
-.box p,.mute{color:var(--mute)}.fa p,.fb p,.fc p{color:var(--on)}
-.big{font-size:3rem;font-weight:700}
-.tap{transition:transform .2s,border-color .2s}.tap:hover{transform:translateY(-3px);border-color:var(--a)}
-.more{display:none;margin-top:10px}.open .more{display:block}
-.hint{font-size:.85rem;margin-top:8px}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-.chips span,.chips button{border:1px solid var(--line);border-radius:99px;padding:5px 14px}
-.chips [aria-pressed=true]{background:var(--a);color:var(--on)}
-.btn{display:inline-block;margin-top:18px;background:var(--a);color:var(--on);padding:11px 22px;border-radius:99px;font-weight:600}
-/* ============================================================
-   5. NAVIGASI MELAYANG
-   Menu bawah yang bisa digeser, plus tombol pengaturan.
-   ============================================================ */
-nav{position:fixed;left:50%;bottom:0;transform:translateX(-50%);width:max-content;max-width:calc(100% - 24px);margin-bottom:calc(16px + env(safe-area-inset-bottom,0px));display:flex;gap:4px;padding:7px;overflow-x:auto;scrollbar-width:none;background:color-mix(in srgb,var(--card) 82%,transparent);backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:99px;box-shadow:0 14px 40px #0007;cursor:grab;touch-action:pan-x}
-nav button{flex:none;white-space:nowrap;padding:10px 18px;border-radius:99px;color:var(--mute);font-weight:600}
-nav button[aria-current=true]{background:var(--a);color:var(--on)}
-nav #more{position:sticky;right:0;width:44px;padding:10px 0;background:var(--card);border:1px solid var(--line)}
-/* ============================================================
-   6. POPUP DETAIL
-   Jendela detail sertifikat dan proyek.
-   ============================================================ */
-dialog{margin:auto;width:min(440px,90%);background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:26px;padding:26px}
-dialog::backdrop{background:#000a}
-/* ============================================================
-   7. RESPONSIF
-   Tampilan HP dan preferensi tanpa animasi.
-   ============================================================ */
-@media(max-width:700px){.box,.w3,.w4{grid-column:span 6}.half{grid-column:span 3}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-/* ============================================================
-   8. MENU PENGATURAN
-   Daftar pilihan tema dan bahasa.
-   ============================================================ */
-#menu{position:fixed;z-index:20;right:16px;bottom:calc(86px + env(safe-area-inset-bottom,0px));width:210px;max-height:70%;overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px;box-shadow:0 14px 40px #0007}
-#menu[hidden]{display:none}#menu p{color:var(--mute);font-size:.8rem;padding:6px 10px}
-#menu button{display:block;width:100%;text-align:left;padding:8px 10px;border-radius:12px}
-#menu [aria-pressed=true]{background:var(--a);color:var(--on);font-weight:600}
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <!-- #region SEO -->
+    <title>Agus Syahril Mubarok | Software Engineer</title>
+    <meta
+      name="description"
+      content="Portfolio of Agus Syahril Mubarok, Software Engineer in Jakarta: backend and cloud experience, education, certifications and projects."
+    />
+    <link rel="canonical" href="https://agussyahrilmubarok.github.io/" />
+    <link
+      rel="icon"
+      href="https://agussyahrilmubarok.github.io/assets/android-chrome-512x512.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Agus Syahril Mubarok | Software Engineer"
+    />
+    <meta
+      property="og:description"
+      content="Portfolio of Agus Syahril Mubarok, Software Engineer in Jakarta: backend and cloud experience, education, certifications and projects."
+    />
+    <meta property="og:url" content="https://agussyahrilmubarok.github.io/" />
+    <meta
+      property="og:image"
+      content="https://agussyahrilmubarok.github.io/assets/about/profile.jpg"
+    />
+    <meta name="twitter:card" content="summary" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Agus Syahril Mubarok",
+        "jobTitle": "Software Engineer",
+        "url": "https://agussyahrilmubarok.github.io/",
+        "image": "https://agussyahrilmubarok.github.io/assets/about/profile.jpg",
+        "sameAs": [
+          "https://github.com/agussyahrilmubarok",
+          "https://www.linkedin.com/in/agus-syahril-mubarok",
+          "https://medium.com/@agussyahrilmubarok"
+        ]
+      }
+    </script>
+    <!-- #endregion SEO -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* #region Theme Colors */
+      :root {
+        --bg: #0e1020;
+        --card: #191c33;
+        --line: #2b2f50;
+        --ink: #eef0ff;
+        --mute: #a3a8cc;
+        --a: #b7a6ff;
+        --b: #7ee0c3;
+        --c: #ffc58f;
+        --on: #14162a;
+        color-scheme: dark;
+        box-sizing: border-box;
+        padding-top: env(safe-area-inset-top, 0px);
+        padding-bottom: env(safe-area-inset-bottom, 0px);
+      }
+      :root.light {
+        --bg: #eef0fb;
+        --card: #fff;
+        --line: #d8dbef;
+        --ink: #191c33;
+        --mute: #565b80;
+        color-scheme: light;
+      }
+      /* #endregion Theme Colors */
 
-a{color:inherit}a.box{text-decoration:none;display:block}a.btn{text-decoration:none;color:var(--on);margin-right:8px}.box img{width:100%;max-width:220px;border-radius:20px;display:block}.chips a{border:1px solid var(--line);border-radius:99px;padding:5px 14px}
+      /* #region Base & Typography */
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        height: 100%;
+        overflow: hidden;
+      }
+      html {
+        scroll-padding-top: env(safe-area-inset-top, 0px);
+      }
+      body {
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          16px/1.6 Figtree,
+          system-ui,
+          sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      .big {
+        font-family: "Bricolage Grotesque", system-ui, sans-serif;
+        line-height: 1.15;
+      }
+      h1 {
+        font-size: clamp(2.2rem, 6vw, 4rem);
+      }
+      h2 {
+        font-size: clamp(1.8rem, 4vw, 2.6rem);
+        margin-bottom: 16px;
+      }
+      h3 {
+        font-size: 1.2rem;
+      }
+      button {
+        font: inherit;
+        color: inherit;
+        cursor: pointer;
+        border: 0;
+        background: none;
+      }
+      :focus-visible {
+        outline: 2px solid var(--b);
+        outline-offset: 3px;
+      }
+      /* #endregion Base & Typography */
 
-/* ===== PALET WARNA ALTERNATIF ===== */
-:root[data-c="ocean"]{--a:#7cc4ff;--b:#6ee7e0;--c:#c4d4ff}
-:root[data-c="ocean"]:not(.light){--bg:#071722;--card:#0f2535;--line:#1e3f56}
-:root[data-c="forest"]{--a:#9ddc8b;--b:#e4d77a;--c:#f0b592}
-:root[data-c="forest"]:not(.light){--bg:#0d1712;--card:#17261e;--line:#2b4234}
-:root[data-c="sunset"]{--a:#ff9e8a;--b:#ffcf6e;--c:#f5a9d0}
-:root[data-c="sunset"]:not(.light){--bg:#1b1016;--card:#2b1a23;--line:#4a2d3c}
-</style>
-</head>
-<body>
-<main id="deck">
-<!-- ========== INTRO ========== -->
-<section id="intro" aria-label="Introduction"><div class="wrap"><div class="bento"><div class="box w4"><h1>Hi, I’m Agus Syahril Mubarok.</h1><p>Software Engineer based in Jakarta, focused on backend development and cloud infrastructure with Go, Java and C#.</p><a class="btn" href="https://agussyahrilmubarok.github.io/assets/cv.pdf" target="_blank" rel="noopener">CV</a><a class="btn" href="https://agussyahrilmubarok.github.io/assets/resume.pdf" target="_blank" rel="noopener">Resume</a></div><div class="box fa" style="display:grid;place-items:center"><img src="https://agussyahrilmubarok.github.io/assets/about/profile.jpg" alt="Agus Syahril Mubarok" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'big',textContent:'AS'}))"></div><div class="box half fb"><div class="big">4+</div><p>years in software</p></div><div class="box half fc"><div class="big">10</div><p>projects</p></div><div class="box"><h3>Right now</h3><p>Contributing to Kratos, learning DevOps at Fast Campus, and reading The DevOps Handbook and Systems Performance.</p></div><div class="box w4"><h3>Skills</h3><div class="chips"><span>Go</span><span>Java</span><span>Spring</span><span>C#</span><span>.NET</span><span>Python</span><span>Kotlin</span><span>TypeScript</span><span>Vue</span><span>React</span><span>PHP</span><span>Laravel</span><span>Kafka</span><span>RabbitMQ</span><span>PostgreSQL</span><span>MySQL</span><span>MongoDB</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>GCP</span><span>Azure</span><span>TensorFlow</span></div></div><div class="box"><h3>Contact</h3><div class="chips"><a class="" href="mailto:mrschwartx@gmail.com" target="_blank" rel="noopener">Email</a><a class="" href="https://github.com/agussyahrilmubarok" target="_blank" rel="noopener">GitHub</a><a class="" href="https://www.linkedin.com/in/agus-syahril-mubarok" target="_blank" rel="noopener">LinkedIn</a><a class="" href="https://medium.com/@agussyahrilmubarok" target="_blank" rel="noopener">Medium</a><a class="" href="https://twitter.com/mrschwartx" target="_blank" rel="noopener">Twitter</a></div></div></div></div></section>
-<!-- ========== EXPERIENCES ========== -->
-<section id="experiences" aria-label="Experiences"><div class="wrap"><h2>Experiences</h2><div class="bento"><button class="box w6 tap acc" aria-expanded="false"><h3>Software Engineer · HAND Enterprise Solutions Indonesia</h3><p>September 2024 – present</p><p class="more">Operations &amp; Maintenance team supporting Store O2O, Store Inventory and the Order Management System.</p><p class="hint">Tap for details</p></button><button class="box w6 tap acc" aria-expanded="false"><h3>Backend Engineer · MZS Software House</h3><p>December 2021 – November 2023</p><p class="more">Built REST APIs in Go, managed SQL databases, automated CI/CD with Docker, Kubernetes and AWS, and built event-driven microservices with Kafka in Scrum.</p><p class="hint">Tap for details</p></button><button class="box w3 tap acc" aria-expanded="false"><h3>Process Engineer · PT Astra Honda Motor</h3><p>December 2017 – November 2019</p><p class="more">Optimized die casting parameters, analyzed defects and downtime, worked across teams and documented SOPs.</p><p class="hint">Tap for details</p></button><button class="box w3 tap acc" aria-expanded="false"><h3>IT Support · Axioo Class Program</h3><p>September – November 2016</p><p class="more">Hardware, software and network support, asset management and IT rollouts.</p><p class="hint">Tap for details</p></button></div></div></section>
-<!-- ========== EDUCATION ========== -->
-<section id="education" aria-label="Education"><div class="wrap"><h2>Education</h2><div class="bento"><div class="box w6 fa"><h3>Universitas Islam Al-Ihya Kuningan</h3><p>Computer Science – Informatics, 2020 – 2024</p><p>Final project: prototype of a robotic automatic waste classification system with machine learning.</p></div><div class="box w6 fc"><h3>SMK Pertiwi Kuningan</h3><p>Computer Network Engineering, 2014 – 2017</p><p>Project: design and implementation of an IoT-based smart school system.</p></div></div></div></section>
-<!-- ========== CERTIFICATE ========== -->
-<section id="certificate" aria-label="Certificate"><div class="wrap"><h2>Certificate</h2><div class="bento"><a class="box tap" href="https://www.dicoding.com/certificates/GRX5220VVX0M" target="_blank" rel="noopener"><h3>NodeJS Back-End Developer Expert</h3><p>Dicoding ↗</p></a><a class="box tap" href="https://www.dicoding.com/certificates/1OP8W6M31XQK" target="_blank" rel="noopener"><h3>Machine Learning for Android</h3><p>Dicoding ↗</p></a><a class="box tap" href="https://www.dicoding.com/certificates/ERZRWQNM2XYV" target="_blank" rel="noopener"><h3>Android Development Fundamental</h3><p>Dicoding ↗</p></a><a class="box tap" href="https://www.dicoding.com/certificates/JLX1WWY2GP72" target="_blank" rel="noopener"><h3>Machine Learning Fundamental</h3><p>Dicoding ↗</p></a><a class="box tap" href="https://www.dicoding.com/certificates/81P234J18XOY" target="_blank" rel="noopener"><h3>Cloud Practitioner Essentials AWS</h3><p>Dicoding ↗</p></a><a class="box tap" href="https://digitalent.kominfo.go.id/cek-sertifikat?registrasi=1955617840-152" target="_blank" rel="noopener"><h3>Scalable Web Service with Go</h3><p>Digitalent Kominfo ↗</p></a><a class="box tap" href="https://sertiva.id/credential/8876d285-3735-4bc0-8ce3-35abf9a6da83" target="_blank" rel="noopener"><h3>Introduction of System Analyst</h3><p>Sertiva ↗</p></a><div class="box"><h3>Hardware Technology Specialist</h3><p>Axioo Class Program</p></div></div></div></section>
-<!-- ========== PORTFOLIO ========== -->
-<section id="portfolio" aria-label="Portfolio"><div class="wrap"><h2>Portfolio</h2><div class="chips" id="filter" style="margin:0 0 16px"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="web">Web</button><button aria-pressed="false" data-f="backend">Backend</button><button aria-pressed="false" data-f="ml">ML & Android</button></div><div class="bento"><button class="box w3 fa tap pop" data-cat="ml" data-info="IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app." data-url="https://agussyahrilmubarok.github.io/projects/biniq"><h3>BinIQ</h3><p>ESP32 · TensorFlow · Kotlin · Firebase</p></button><button class="box w3 fb tap pop" data-cat="ml" data-info="Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy." data-url="https://agussyahrilmubarok.github.io/projects/capstone-cocodiag"><h3>CocoDiag</h3><p>Kotlin · TensorFlow · Flask · Google Cloud</p></button><button class="box w4 tap pop" data-cat="web" data-info="Crowdfunding platform with Midtrans and Xendit payments and an admin panel." data-url="https://agussyahrilmubarok.github.io/projects/demo-backerhub"><h3>BackerHub</h3><p>Go · Vue · PostgreSQL · Docker</p></button><button class="box fc tap pop" data-cat="web" data-info="Geographic data platform with a public map and a permission-based dashboard." data-url="https://agussyahrilmubarok.github.io/projects/demo-geoadmin"><h3>GeoAdmin</h3><p>Java · Spring Boot · React</p></button><button class="box  tap pop" data-cat="backend" data-info="Coupons and discounts with validation, usage limits and payment integration." data-url="https://agussyahrilmubarok.github.io/projects/"><h3>School Coupon Feature</h3><p>Java · Redis · Kafka</p></button><button class="box  tap pop" data-cat="backend" data-info="Backend for students, teachers, schedules, payments and academic records." data-url="https://agussyahrilmubarok.github.io/projects/"><h3>School Management</h3><p>Go · PostgreSQL</p></button><button class="box  tap pop" data-cat="web" data-info="Computer-based test with question bank, timer and scoring." data-url="https://agussyahrilmubarok.github.io/projects/mzstoeflcbt"><h3>TOEFL Course CBT</h3><p>PHP · Laravel · MySQL</p></button><button class="box  tap pop" data-cat="web" data-info="Multi-tenant SaaS POS with inventory, payments and sales reports." data-url="https://agussyahrilmubarok.github.io/projects/mzspointofsales"><h3>MZS Point of Sales</h3><p>PHP · Laravel · MySQL</p></button><button class="box  tap pop" data-cat="web" data-info="Laundry management with order tracking and payments." data-url="https://agussyahrilmubarok.github.io/projects/mzsamanahlaundry"><h3>Amanah Laundry</h3><p>PHP · Laravel · Midtrans</p></button><button class="box  tap pop" data-cat="web" data-info="Motorcycle dealership CMS for stock, sales and reports." data-url="https://agussyahrilmubarok.github.io/projects/mzsfosmotor"><h3>FOS Motor CMS</h3><p>PHP · Laravel · MySQL</p></button></div></div></section>
-</main>
-<nav id="nav"><button>👋 Introduction</button><button>💼 Experiences</button><button>🎓 Education</button><button>🏅 Certificate</button><button>🗂️ Portfolio</button><button id="more" aria-label="Settings" aria-expanded="false">⚙️</button></nav>
-<div id="menu" hidden><p>Theme</p><button data-theme-set="dark">🌙 Dark</button><button data-theme-set="light">☀️ Light</button><button data-color="lavender">🟣 Lavender</button><button data-color="ocean">🔵 Ocean</button><button data-color="forest">🟢 Forest</button><button data-color="sunset">🟠 Sunset</button><p>Language</p><button data-lang="en">🇬🇧 English</button><button data-lang="id">🇮🇩 Indonesia</button><button data-lang="ja">🇯🇵 日本語</button></div>
-<dialog id="dlg"><h3 id="dt"></h3><p id="di" class="mute"></p><form method="dialog"><a class="btn" id="dl" target="_blank" rel="noopener">Read more</a><button class="btn">Close</button></form></dialog>
-<script>
-/* ===== A. NAVIGASI: geser halaman, menu aktif, seret nav, keyboard ===== */
-const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
-const deck=$('#deck'),nav=$('#nav'),tabs=$$('#nav button:not(#more)');
-let cur=-1,down=null,moved=false;
-function mark(i){if(i===cur||!tabs[i])return;cur=i;tabs.forEach((b,n)=>b.setAttribute('aria-current',n===i));nav.scrollTo({left:tabs[i].offsetLeft-(nav.clientWidth-tabs[i].offsetWidth)/2,behavior:'smooth'})}
-const go=i=>deck.scrollTo({left:i*deck.clientWidth,behavior:'smooth'});
-deck.addEventListener('scroll',()=>mark(Math.round(deck.scrollLeft/deck.clientWidth)));
-nav.addEventListener('pointerdown',e=>{moved=false;if(e.pointerType==='mouse')down={x:e.clientX,s:nav.scrollLeft}});
-addEventListener('pointermove',e=>{if(!down)return;const d=e.clientX-down.x;if(Math.abs(d)>5){moved=true;nav.scrollLeft=down.s-d}});
-addEventListener('pointerup',()=>down=null);
-tabs.forEach((b,i)=>b.onclick=()=>{if(!moved)go(i)});
-addEventListener('keydown',e=>{if($('#dlg').open)return;if(e.key==='ArrowRight')go(Math.min(cur+1,4));if(e.key==='ArrowLeft')go(Math.max(cur-1,0))});
-addEventListener('resize',()=>deck.scrollLeft=cur*deck.clientWidth);
-/* ===== B. KARTU: detail, popup, filter ===== */
-$$('.acc').forEach(b=>b.onclick=()=>b.setAttribute('aria-expanded',b.classList.toggle('open')));
-$$('.pop').forEach(b=>b.onclick=()=>{$('#dt').textContent=b.querySelector('h3').textContent;$('#di').textContent=b.dataset.info;$('#dl').href=b.dataset.url;$('#dlg').showModal()});
-$$('#filter button').forEach(f=>f.onclick=()=>{$$('#filter button').forEach(x=>x.setAttribute('aria-pressed',x===f));$$('[data-cat]').forEach(c=>c.hidden=f.dataset.f!=='all'&&c.dataset.cat!==f.dataset.f)});
-/* ===== C. BAHASA: T = {English: [Indonesia, 日本語]} ===== */
-const T={"Hi, I’m Agus Syahril Mubarok.": ["Halo, saya Agus Syahril Mubarok.", "こんにちは、Agus Syahril Mubarokです。"], "Software Engineer based in Jakarta, focused on backend development and cloud infrastructure with Go, Java and C#.": ["Software Engineer di Jakarta, fokus pada backend dan infrastruktur cloud dengan Go, Java, dan C#.", "ジャカルタ在住のソフトウェアエンジニア。Go、Java、C#によるバックエンドとクラウド基盤が専門です。"], "years in software": ["tahun di software", "年のソフトウェア経験"], "projects": ["proyek", "件のプロジェクト"], "Right now": ["Saat ini", "現在"], "Contributing to Kratos, learning DevOps at Fast Campus, and reading The DevOps Handbook and Systems Performance.": ["Berkontribusi di Kratos, belajar DevOps di Fast Campus, serta membaca The DevOps Handbook dan Systems Performance.", "Kratosに貢献し、Fast CampusでDevOpsを学習中。The DevOps HandbookとSystems Performanceを読んでいます。"], "Skills": ["Keahlian", "スキル"], "Contact": ["Kontak", "連絡先"], "Experiences": ["Pengalaman", "職歴"], "September 2024 – present": ["September 2024 – sekarang", "2024年9月～現在"], "Operations & Maintenance team supporting Store O2O, Store Inventory and the Order Management System.": ["Tim Operations & Maintenance yang mendukung Store O2O, Store Inventory, dan Order Management System.", "運用保守チームで店舗O2O、在庫管理、注文管理システムを担当。"], "Tap for details": ["Ketuk untuk detail", "タップして詳細"], "December 2021 – November 2023": ["Desember 2021 – November 2023", "2021年12月～2023年11月"], "Built REST APIs in Go, managed SQL databases, automated CI/CD with Docker, Kubernetes and AWS, and built event-driven microservices with Kafka in Scrum.": ["Membangun REST API dengan Go, mengelola database SQL, otomatisasi CI/CD dengan Docker, Kubernetes, dan AWS, serta microservices event-driven dengan Kafka dalam Scrum.", "GoでREST APIを開発し、SQLデータベースを管理。Docker、Kubernetes、AWSでCI/CDを自動化し、Kafkaでイベント駆動型マイクロサービスを構築（スクラム）。"], "December 2017 – November 2019": ["Desember 2017 – November 2019", "2017年12月～2019年11月"], "Optimized die casting parameters, analyzed defects and downtime, worked across teams and documented SOPs.": ["Mengoptimalkan parameter die casting, menganalisis cacat dan downtime, berkolaborasi lintas tim, dan menyusun SOP.", "ダイカスト条件の最適化、不良と停止の原因分析、部門間連携、SOP作成。"], "September – November 2016": ["September – November 2016", "2016年9月～11月"], "Hardware, software and network support, asset management and IT rollouts.": ["Dukungan hardware, software, dan jaringan, pengelolaan aset, serta implementasi proyek IT.", "ハードウェア、ソフトウェア、ネットワークの支援と資産管理、IT導入。"], "Education": ["Pendidikan", "学歴"], "Computer Science – Informatics, 2020 – 2024": ["Ilmu Komputer – Informatika, 2020 – 2024", "情報学（コンピュータサイエンス）2020～2024年"], "Final project: prototype of a robotic automatic waste classification system with machine learning.": ["Tugas akhir: prototipe sistem klasifikasi sampah otomatis berbasis robotika dan machine learning.", "卒業研究：機械学習とロボットによるゴミ自動分別システムの試作。"], "Computer Network Engineering, 2014 – 2017": ["Teknik Komputer dan Jaringan, 2014 – 2017", "コンピュータネットワーク科 2014～2017年"], "Project: design and implementation of an IoT-based smart school system.": ["Proyek: perancangan dan implementasi sistem sekolah pintar berbasis IoT.", "課題：IoTを使ったスマートスクールシステムの設計と実装。"], "Certificate": ["Sertifikat", "資格"], "Portfolio": ["Portofolio", "作品"], "All": ["Semua", "すべて"], "IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app.": ["Sistem IoT dan ML yang memilah sampah organik dan anorganik otomatis, dengan aplikasi riwayat Android.", "有機・無機ゴミを自動分別するIoTと機械学習のシステム。履歴確認用Androidアプリ付き。"], "Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy.": ["Aplikasi Android untuk mendiagnosis penyakit kelapa dari foto, akurasi uji 98,5%.", "写真からココヤシの病気を診断するAndroidアプリ。テスト精度98.5%。"], "Crowdfunding platform with Midtrans and Xendit payments and an admin panel.": ["Platform crowdfunding dengan pembayaran Midtrans dan Xendit serta panel admin.", "MidtransとXendit決済、管理画面を備えたクラウドファンディング。"], "Geographic data platform with a public map and a permission-based dashboard.": ["Platform data geografis dengan peta publik dan dashboard berizin.", "公開地図と権限管理ダッシュボードを持つ地理データ基盤。"], "Coupons and discounts with validation, usage limits and payment integration.": ["Kupon dan diskon dengan validasi, batas pemakaian, dan integrasi pembayaran.", "検証、利用上限、決済連携を備えたクーポン機能。"], "Backend for students, teachers, schedules, payments and academic records.": ["Backend untuk siswa, guru, jadwal, pembayaran, dan data akademik.", "生徒、教員、時間割、支払い、成績を扱うバックエンド。"], "Computer-based test with question bank, timer and scoring.": ["Ujian berbasis komputer dengan bank soal, timer, dan penilaian.", "問題管理、タイマー、採点機能を持つ試験システム。"], "Multi-tenant SaaS POS with inventory, payments and sales reports.": ["POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan.", "在庫、決済、売上レポートを備えたマルチテナントPOS。"], "Laundry management with order tracking and payments.": ["Manajemen laundry dengan pelacakan order dan pembayaran.", "注文追跡と決済を備えたランドリー管理。"], "Motorcycle dealership CMS for stock, sales and reports.": ["CMS dealer motor untuk stok, penjualan, dan laporan.", "在庫、販売、報告を扱うバイク販売店向けCMS。"], "👋 Introduction": ["👋 Perkenalan", "👋 自己紹介"], "💼 Experiences": ["💼 Pengalaman", "💼 職歴"], "🎓 Education": ["🎓 Pendidikan", "🎓 学歴"], "🏅 Certificate": ["🏅 Sertifikat", "🏅 資格"], "🗂️ Portfolio": ["🗂️ Portofolio", "🗂️ 作品"], "Theme": ["Tema", "テーマ"], "Dark": ["Gelap", "ダーク"], "Light": ["Terang", "ライト"], "Language": ["Bahasa", "言語"], "Read more": ["Selengkapnya", "詳しく見る"], "Close": ["Tutup", "閉じる"]};
-const nodes=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
-while(w.nextNode()){const n=w.currentNode,raw=n.textContent,k=Object.keys(T).find(k=>raw.trim()===k);if(k)nodes.push([n,raw,k])}
-const infos=$$('[data-info]').map(e=>[e,e.dataset.info]);
-const save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
-const press=(a,v)=>$$(`[data-${a}]`).forEach(b=>b.setAttribute('aria-pressed',b.getAttribute('data-'+a)===v));
-function setLang(l){const i={id:0,ja:1}[l];if(i===undefined)l='en';document.documentElement.lang=l;const tr=k=>l==='en'?k:T[k][i];
-nodes.forEach(([n,raw,k])=>n.textContent=raw.replace(k,()=>tr(k)));infos.forEach(([e,k])=>e.dataset.info=tr(k));press('lang',l);const c=cur;cur=-1;mark(Math.max(c,0))}
-/* ===== D. MENU: tema, bahasa, simpan pilihan ===== */
-function setTheme(v){document.documentElement.classList.toggle('light',v==='light');press('theme-set',v)}
-const menu=$('#menu'),more=$('#more'),openMenu=o=>{menu.hidden=!o;more.setAttribute('aria-expanded',o)};
-more.onclick=()=>openMenu(menu.hidden);
-addEventListener('click',e=>{if(!e.target.closest('#menu,#more'))openMenu(false)});
-addEventListener('keydown',e=>{if(e.key==='Escape')openMenu(false)});
-$$('[data-theme-set]').forEach(b=>b.onclick=()=>{setTheme(b.dataset.themeSet);save('theme',b.dataset.themeSet)});
-$$('[data-lang]').forEach(b=>b.onclick=()=>{setLang(b.dataset.lang);save('lang',b.dataset.lang)});
-function setColor(v){document.documentElement.dataset.c=v;press('color',v)}
-$$('[data-color]').forEach(b=>b.onclick=()=>{setColor(b.dataset.color);save('color',b.dataset.color)});
-let sl='en',st='dark',sc='lavender';try{sc=localStorage.getItem('color')||sc}catch{}
-try{sl=localStorage.getItem('lang')||sl;st=localStorage.getItem('theme')||st}catch{}
-setColor(sc);setTheme(st);setLang(sl);
-</script>
-</body>
+      /* #region Swipe Pages */
+      #deck {
+        display: flex;
+        height: 100%;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+      }
+      section {
+        flex: 0 0 100%;
+        height: 100%;
+        overflow-y: auto;
+        scroll-snap-align: start;
+        padding: 28px 18px 130px;
+      }
+      /* #endregion Swipe Pages */
+
+      /* #region Bento Grid */
+      .wrap {
+        max-width: 1000px;
+        margin: auto;
+      }
+      .bento {
+        display: grid;
+        grid-template-columns: repeat(6, 1fr);
+        gap: 14px;
+      }
+      .box {
+        grid-column: span 2;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 26px;
+        padding: 22px;
+        text-align: left;
+      }
+      .w3 {
+        grid-column: span 3;
+      }
+      .w4 {
+        grid-column: span 4;
+      }
+      .w6 {
+        grid-column: span 6;
+      }
+      .fa,
+      .fb,
+      .fc {
+        color: var(--on);
+        border: 0;
+      }
+      .fa {
+        background: var(--a);
+      }
+      .fb {
+        background: var(--b);
+      }
+      .fc {
+        background: var(--c);
+      }
+      .box p,
+      .mute {
+        color: var(--mute);
+      }
+      .fa p,
+      .fb p,
+      .fc p {
+        color: var(--on);
+      }
+      .big {
+        font-size: 3rem;
+        font-weight: 700;
+      }
+      .tap {
+        transition:
+          transform 0.2s,
+          border-color 0.2s;
+      }
+      .tap:hover {
+        transform: translateY(-3px);
+        border-color: var(--a);
+      }
+      .more {
+        display: none;
+        margin-top: 10px;
+      }
+      .open .more {
+        display: block;
+      }
+      .hint {
+        font-size: 0.85rem;
+        margin-top: 8px;
+      }
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+      }
+      .chips span,
+      .chips button {
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 5px 14px;
+      }
+      .chips [aria-pressed="true"] {
+        background: var(--a);
+        color: var(--on);
+      }
+      .btn {
+        display: inline-block;
+        margin-top: 18px;
+        background: var(--a);
+        color: var(--on);
+        padding: 11px 22px;
+        border-radius: 99px;
+        font-weight: 600;
+      }
+      /* #endregion Bento Grid */
+
+      /* #region Floating Navigation */
+      nav {
+        position: fixed;
+        left: 50%;
+        bottom: 0;
+        transform: translateX(-50%);
+        width: max-content;
+        max-width: calc(100% - 24px);
+        margin-bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+        display: flex;
+        gap: 4px;
+        padding: 7px;
+        overflow-x: auto;
+        scrollbar-width: none;
+        background: color-mix(in srgb, var(--card) 82%, transparent);
+        backdrop-filter: blur(14px);
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        box-shadow: 0 14px 40px #0007;
+        cursor: grab;
+        touch-action: pan-x;
+      }
+      nav button {
+        flex: none;
+        white-space: nowrap;
+        padding: 10px 18px;
+        border-radius: 99px;
+        color: var(--mute);
+        font-weight: 600;
+      }
+      nav button[aria-current="true"] {
+        background: var(--a);
+        color: var(--on);
+      }
+      nav #more {
+        position: sticky;
+        right: 0;
+        width: 44px;
+        padding: 10px 0;
+        background: var(--card);
+        border: 1px solid var(--line);
+      }
+      /* #endregion Floating Navigation */
+
+      /* #region Detail Popup */
+      dialog {
+        margin: auto;
+        width: min(440px, 90%);
+        background: var(--card);
+        color: var(--ink);
+        border: 1px solid var(--line);
+        border-radius: 26px;
+        padding: 26px;
+      }
+      dialog::backdrop {
+        background: #000a;
+      }
+      /* #endregion Detail Popup */
+
+      /* #region Responsive */
+      @media (max-width: 700px) {
+        .box,
+        .w3,
+        .w4 {
+          grid-column: span 6;
+        }
+        .half {
+          grid-column: span 3;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition: none !important;
+          scroll-behavior: auto !important;
+        }
+      }
+      /* #endregion Responsive */
+
+      /* #region Settings Menu */
+      #menu {
+        position: fixed;
+        z-index: 20;
+        right: 16px;
+        bottom: calc(86px + env(safe-area-inset-bottom, 0px));
+        width: 210px;
+        max-height: 70%;
+        overflow-y: auto;
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: 10px;
+        box-shadow: 0 14px 40px #0007;
+      }
+      #menu[hidden] {
+        display: none;
+      }
+      #menu p {
+        color: var(--mute);
+        font-size: 0.8rem;
+        padding: 6px 10px;
+      }
+      #menu button {
+        display: block;
+        width: 100%;
+        text-align: left;
+        padding: 8px 10px;
+        border-radius: 12px;
+      }
+      #menu [aria-pressed="true"] {
+        background: var(--a);
+        color: var(--on);
+        font-weight: 600;
+      }
+      /* #endregion Settings Menu */
+
+      /* #region Links & Photo */
+      a {
+        color: inherit;
+      }
+      a.box {
+        text-decoration: none;
+        display: block;
+      }
+      a.btn {
+        text-decoration: none;
+        color: var(--on);
+        margin-right: 8px;
+      }
+      .box img {
+        width: 100%;
+        max-width: 220px;
+        border-radius: 20px;
+        display: block;
+      }
+      .chips a {
+        border: 1px solid var(--line);
+        border-radius: 99px;
+        padding: 5px 14px;
+      }
+      /* #endregion Links & Photo */
+
+      /* #region Color Palettes */
+      :root[data-c="ocean"] {
+        --a: #7cc4ff;
+        --b: #6ee7e0;
+        --c: #c4d4ff;
+      }
+      :root[data-c="ocean"]:not(.light) {
+        --bg: #071722;
+        --card: #0f2535;
+        --line: #1e3f56;
+      }
+      :root[data-c="forest"] {
+        --a: #9ddc8b;
+        --b: #e4d77a;
+        --c: #f0b592;
+      }
+      :root[data-c="forest"]:not(.light) {
+        --bg: #0d1712;
+        --card: #17261e;
+        --line: #2b4234;
+      }
+      :root[data-c="sunset"] {
+        --a: #ff9e8a;
+        --b: #ffcf6e;
+        --c: #f5a9d0;
+      }
+      :root[data-c="sunset"]:not(.light) {
+        --bg: #1b1016;
+        --card: #2b1a23;
+        --line: #4a2d3c;
+      }
+      /* #endregion Color Palettes */
+    </style>
+  </head>
+  <body>
+    <main id="deck">
+      <!-- #region Introduction -->
+      <section id="intro" aria-label="Introduction">
+        <div class="wrap">
+          <div class="bento">
+            <div class="box w4">
+              <h1>Hi, I’m Agus Syahril Mubarok.</h1>
+              <p>
+                Software Engineer based in Jakarta, focused on backend
+                development and cloud infrastructure with Go, Java and C#.
+              </p>
+              <a
+                class="btn"
+                href="https://agussyahrilmubarok.github.io/assets/cv.pdf"
+                target="_blank"
+                rel="noopener"
+                >CV</a
+              ><a
+                class="btn"
+                href="https://agussyahrilmubarok.github.io/assets/resume.pdf"
+                target="_blank"
+                rel="noopener"
+                >Resume</a
+              >
+            </div>
+            <div class="box fa" style="display: grid; place-items: center">
+              <img
+                src="https://agussyahrilmubarok.github.io/assets/about/profile.jpg"
+                alt="Agus Syahril Mubarok"
+                onerror="
+                  this.replaceWith(
+                    Object.assign(document.createElement('span'), {
+                      className: 'big',
+                      textContent: 'AS',
+                    }),
+                  )
+                "
+              />
+            </div>
+            <div class="box half fb">
+              <div class="big">4+</div>
+              <p>years in software</p>
+            </div>
+            <div class="box half fc">
+              <div class="big">10</div>
+              <p>projects</p>
+            </div>
+            <div class="box">
+              <h3>Right now</h3>
+              <p>
+                Contributing to Kratos, learning DevOps at Fast Campus, and
+                reading The DevOps Handbook and Systems Performance.
+              </p>
+            </div>
+            <div class="box w4">
+              <h3>Skills</h3>
+              <div class="chips">
+                <span>Go</span><span>Java</span><span>Spring</span
+                ><span>C#</span><span>.NET</span><span>Python</span
+                ><span>Kotlin</span><span>TypeScript</span><span>Vue</span
+                ><span>React</span><span>PHP</span><span>Laravel</span
+                ><span>Kafka</span><span>RabbitMQ</span><span>PostgreSQL</span
+                ><span>MySQL</span><span>MongoDB</span><span>Docker</span
+                ><span>Kubernetes</span><span>AWS</span><span>GCP</span
+                ><span>Azure</span><span>TensorFlow</span>
+              </div>
+            </div>
+            <div class="box">
+              <h3>Contact</h3>
+              <div class="chips">
+                <a
+                  class=""
+                  href="mailto:mrschwartx@gmail.com"
+                  target="_blank"
+                  rel="noopener"
+                  >Email</a
+                ><a
+                  class=""
+                  href="https://github.com/agussyahrilmubarok"
+                  target="_blank"
+                  rel="noopener"
+                  >GitHub</a
+                ><a
+                  class=""
+                  href="https://www.linkedin.com/in/agus-syahril-mubarok"
+                  target="_blank"
+                  rel="noopener"
+                  >LinkedIn</a
+                ><a
+                  class=""
+                  href="https://medium.com/@agussyahrilmubarok"
+                  target="_blank"
+                  rel="noopener"
+                  >Medium</a
+                ><a
+                  class=""
+                  href="https://twitter.com/mrschwartx"
+                  target="_blank"
+                  rel="noopener"
+                  >Twitter</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Introduction -->
+      <!-- #region Experiences -->
+      <section id="experiences" aria-label="Experiences">
+        <div class="wrap">
+          <h2>Experiences</h2>
+          <div class="bento">
+            <button class="box w6 tap acc" aria-expanded="false">
+              <h3>Software Engineer · HAND Enterprise Solutions Indonesia</h3>
+              <p>September 2024 – present</p>
+              <p class="more">
+                Operations &amp; Maintenance team supporting Store O2O, Store
+                Inventory and the Order Management System.
+              </p>
+              <p class="hint">Tap for details</p></button
+            ><button class="box w6 tap acc" aria-expanded="false">
+              <h3>Backend Engineer · MZS Software House</h3>
+              <p>December 2021 – November 2023</p>
+              <p class="more">
+                Built REST APIs in Go, managed SQL databases, automated CI/CD
+                with Docker, Kubernetes and AWS, and built event-driven
+                microservices with Kafka in Scrum.
+              </p>
+              <p class="hint">Tap for details</p></button
+            ><button class="box w3 tap acc" aria-expanded="false">
+              <h3>Process Engineer · PT Astra Honda Motor</h3>
+              <p>December 2017 – November 2019</p>
+              <p class="more">
+                Optimized die casting parameters, analyzed defects and downtime,
+                worked across teams and documented SOPs.
+              </p>
+              <p class="hint">Tap for details</p></button
+            ><button class="box w3 tap acc" aria-expanded="false">
+              <h3>IT Support · Axioo Class Program</h3>
+              <p>September – November 2016</p>
+              <p class="more">
+                Hardware, software and network support, asset management and IT
+                rollouts.
+              </p>
+              <p class="hint">Tap for details</p>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Experiences -->
+      <!-- #region Education -->
+      <section id="education" aria-label="Education">
+        <div class="wrap">
+          <h2>Education</h2>
+          <div class="bento">
+            <div class="box w6 fa">
+              <h3>Universitas Islam Al-Ihya Kuningan</h3>
+              <p>Computer Science – Informatics, 2020 – 2024</p>
+              <p>
+                Final project: prototype of a robotic automatic waste
+                classification system with machine learning.
+              </p>
+            </div>
+            <div class="box w6 fc">
+              <h3>SMK Pertiwi Kuningan</h3>
+              <p>Computer Network Engineering, 2014 – 2017</p>
+              <p>
+                Project: design and implementation of an IoT-based smart school
+                system.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Education -->
+      <!-- #region Certificate -->
+      <section id="certificate" aria-label="Certificate">
+        <div class="wrap">
+          <h2>Certificate</h2>
+          <div class="bento">
+            <a
+              class="box tap"
+              href="https://www.dicoding.com/certificates/GRX5220VVX0M"
+              target="_blank"
+              rel="noopener"
+              ><h3>NodeJS Back-End Developer Expert</h3>
+              <p>Dicoding ↗</p></a
+            ><a
+              class="box tap"
+              href="https://www.dicoding.com/certificates/1OP8W6M31XQK"
+              target="_blank"
+              rel="noopener"
+              ><h3>Machine Learning for Android</h3>
+              <p>Dicoding ↗</p></a
+            ><a
+              class="box tap"
+              href="https://www.dicoding.com/certificates/ERZRWQNM2XYV"
+              target="_blank"
+              rel="noopener"
+              ><h3>Android Development Fundamental</h3>
+              <p>Dicoding ↗</p></a
+            ><a
+              class="box tap"
+              href="https://www.dicoding.com/certificates/JLX1WWY2GP72"
+              target="_blank"
+              rel="noopener"
+              ><h3>Machine Learning Fundamental</h3>
+              <p>Dicoding ↗</p></a
+            ><a
+              class="box tap"
+              href="https://www.dicoding.com/certificates/81P234J18XOY"
+              target="_blank"
+              rel="noopener"
+              ><h3>Cloud Practitioner Essentials AWS</h3>
+              <p>Dicoding ↗</p></a
+            ><a
+              class="box tap"
+              href="https://digitalent.kominfo.go.id/cek-sertifikat?registrasi=1955617840-152"
+              target="_blank"
+              rel="noopener"
+              ><h3>Scalable Web Service with Go</h3>
+              <p>Digitalent Kominfo ↗</p></a
+            ><a
+              class="box tap"
+              href="https://sertiva.id/credential/8876d285-3735-4bc0-8ce3-35abf9a6da83"
+              target="_blank"
+              rel="noopener"
+              ><h3>Introduction of System Analyst</h3>
+              <p>Sertiva ↗</p></a
+            >
+            <div class="box">
+              <h3>Hardware Technology Specialist</h3>
+              <p>Axioo Class Program</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Certificate -->
+      <!-- #region Portfolio -->
+      <section id="portfolio" aria-label="Portfolio">
+        <div class="wrap">
+          <h2>Portfolio</h2>
+          <div class="chips" id="filter" style="margin: 0 0 16px">
+            <button aria-pressed="true" data-f="all">All</button
+            ><button aria-pressed="false" data-f="web">Web</button
+            ><button aria-pressed="false" data-f="backend">Backend</button
+            ><button aria-pressed="false" data-f="ml">ML & Android</button>
+          </div>
+          <div class="bento">
+            <button
+              class="box w3 fa tap pop"
+              data-cat="ml"
+              data-info="IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app."
+              data-url="https://agussyahrilmubarok.github.io/projects/biniq"
+            >
+              <h3>BinIQ</h3>
+              <p>ESP32 · TensorFlow · Kotlin · Firebase</p></button
+            ><button
+              class="box w3 fb tap pop"
+              data-cat="ml"
+              data-info="Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy."
+              data-url="https://agussyahrilmubarok.github.io/projects/capstone-cocodiag"
+            >
+              <h3>CocoDiag</h3>
+              <p>Kotlin · TensorFlow · Flask · Google Cloud</p></button
+            ><button
+              class="box w4 tap pop"
+              data-cat="web"
+              data-info="Crowdfunding platform with Midtrans and Xendit payments and an admin panel."
+              data-url="https://agussyahrilmubarok.github.io/projects/demo-backerhub"
+            >
+              <h3>BackerHub</h3>
+              <p>Go · Vue · PostgreSQL · Docker</p></button
+            ><button
+              class="box fc tap pop"
+              data-cat="web"
+              data-info="Geographic data platform with a public map and a permission-based dashboard."
+              data-url="https://agussyahrilmubarok.github.io/projects/demo-geoadmin"
+            >
+              <h3>GeoAdmin</h3>
+              <p>Java · Spring Boot · React</p></button
+            ><button
+              class="box tap pop"
+              data-cat="backend"
+              data-info="Coupons and discounts with validation, usage limits and payment integration."
+              data-url="https://agussyahrilmubarok.github.io/projects/"
+            >
+              <h3>School Coupon Feature</h3>
+              <p>Java · Redis · Kafka</p></button
+            ><button
+              class="box tap pop"
+              data-cat="backend"
+              data-info="Backend for students, teachers, schedules, payments and academic records."
+              data-url="https://agussyahrilmubarok.github.io/projects/"
+            >
+              <h3>School Management</h3>
+              <p>Go · PostgreSQL</p></button
+            ><button
+              class="box tap pop"
+              data-cat="web"
+              data-info="Computer-based test with question bank, timer and scoring."
+              data-url="https://agussyahrilmubarok.github.io/projects/mzstoeflcbt"
+            >
+              <h3>TOEFL Course CBT</h3>
+              <p>PHP · Laravel · MySQL</p></button
+            ><button
+              class="box tap pop"
+              data-cat="web"
+              data-info="Multi-tenant SaaS POS with inventory, payments and sales reports."
+              data-url="https://agussyahrilmubarok.github.io/projects/mzspointofsales"
+            >
+              <h3>MZS Point of Sales</h3>
+              <p>PHP · Laravel · MySQL</p></button
+            ><button
+              class="box tap pop"
+              data-cat="web"
+              data-info="Laundry management with order tracking and payments."
+              data-url="https://agussyahrilmubarok.github.io/projects/mzsamanahlaundry"
+            >
+              <h3>Amanah Laundry</h3>
+              <p>PHP · Laravel · Midtrans</p></button
+            ><button
+              class="box tap pop"
+              data-cat="web"
+              data-info="Motorcycle dealership CMS for stock, sales and reports."
+              data-url="https://agussyahrilmubarok.github.io/projects/mzsfosmotor"
+            >
+              <h3>FOS Motor CMS</h3>
+              <p>PHP · Laravel · MySQL</p>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- #endregion Portfolio -->
+    </main>
+    <!-- #region Navigation Bar -->
+    <nav id="nav">
+      <button>👋 Introduction</button><button>💼 Experiences</button
+      ><button>🎓 Education</button><button>🏅 Certificate</button
+      ><button>🗂️ Portfolio</button
+      ><button id="more" aria-label="Settings" aria-expanded="false">⚙️</button>
+    </nav>
+    <!-- #endregion Navigation Bar -->
+    <!-- #region Settings Menu -->
+    <div id="menu" hidden>
+      <p>Theme</p>
+      <button data-theme-set="dark">🌙 Dark</button
+      ><button data-theme-set="light">☀️ Light</button
+      ><button data-color="lavender">🟣 Lavender</button
+      ><button data-color="ocean">🔵 Ocean</button
+      ><button data-color="forest">🟢 Forest</button
+      ><button data-color="sunset">🟠 Sunset</button>
+      <p>Language</p>
+      <button data-lang="en">🇬🇧 English</button
+      ><button data-lang="id">🇮🇩 Indonesia</button
+      ><button data-lang="ja">🇯🇵 日本語</button>
+    </div>
+    <!-- #endregion Settings Menu -->
+    <!-- #region Popup -->
+    <dialog id="dlg">
+      <h3 id="dt"></h3>
+      <p id="di" class="mute"></p>
+      <form method="dialog">
+        <a class="btn" id="dl" target="_blank" rel="noopener">Read more</a
+        ><button class="btn">Close</button>
+      </form>
+    </dialog>
+    <!-- #endregion Popup -->
+    <script>
+      // #region Navigation
+      const $ = (s) => document.querySelector(s),
+        $$ = (s) => [...document.querySelectorAll(s)];
+      const deck = $("#deck"),
+        nav = $("#nav"),
+        tabs = $$("#nav button:not(#more)");
+      let cur = -1,
+        down = null,
+        moved = false;
+      function mark(i) {
+        if (i === cur || !tabs[i]) return;
+        cur = i;
+        tabs.forEach((b, n) => b.setAttribute("aria-current", n === i));
+        nav.scrollTo({
+          left:
+            tabs[i].offsetLeft - (nav.clientWidth - tabs[i].offsetWidth) / 2,
+          behavior: "smooth",
+        });
+      }
+      const go = (i) =>
+        deck.scrollTo({ left: i * deck.clientWidth, behavior: "smooth" });
+      deck.addEventListener("scroll", () =>
+        mark(Math.round(deck.scrollLeft / deck.clientWidth)),
+      );
+      nav.addEventListener("pointerdown", (e) => {
+        moved = false;
+        if (e.pointerType === "mouse")
+          down = { x: e.clientX, s: nav.scrollLeft };
+      });
+      addEventListener("pointermove", (e) => {
+        if (!down) return;
+        const d = e.clientX - down.x;
+        if (Math.abs(d) > 5) {
+          moved = true;
+          nav.scrollLeft = down.s - d;
+        }
+      });
+      addEventListener("pointerup", () => (down = null));
+      tabs.forEach(
+        (b, i) =>
+          (b.onclick = () => {
+            if (!moved) go(i);
+          }),
+      );
+      addEventListener("keydown", (e) => {
+        if ($("#dlg").open) return;
+        if (e.key === "ArrowRight") go(Math.min(cur + 1, 4));
+        if (e.key === "ArrowLeft") go(Math.max(cur - 1, 0));
+      });
+      addEventListener(
+        "resize",
+        () => (deck.scrollLeft = cur * deck.clientWidth),
+      );
+      // #endregion Navigation
+
+      // #region Cards, Popup & Filter
+      $$(".acc").forEach(
+        (b) =>
+          (b.onclick = () =>
+            b.setAttribute("aria-expanded", b.classList.toggle("open"))),
+      );
+      $$(".pop").forEach(
+        (b) =>
+          (b.onclick = () => {
+            $("#dt").textContent = b.querySelector("h3").textContent;
+            $("#di").textContent = b.dataset.info;
+            $("#dl").href = b.dataset.url;
+            $("#dlg").showModal();
+          }),
+      );
+      $$("#filter button").forEach(
+        (f) =>
+          (f.onclick = () => {
+            $$("#filter button").forEach((x) =>
+              x.setAttribute("aria-pressed", x === f),
+            );
+            $$("[data-cat]").forEach(
+              (c) =>
+                (c.hidden =
+                  f.dataset.f !== "all" && c.dataset.cat !== f.dataset.f),
+            );
+          }),
+      );
+      // #endregion Cards, Popup & Filter
+
+      // #region Translations
+      const T = {
+        "Hi, I’m Agus Syahril Mubarok.": [
+          "Halo, saya Agus Syahril Mubarok.",
+          "こんにちは、Agus Syahril Mubarokです。",
+        ],
+        "Software Engineer based in Jakarta, focused on backend development and cloud infrastructure with Go, Java and C#.":
+          [
+            "Software Engineer di Jakarta, fokus pada backend dan infrastruktur cloud dengan Go, Java, dan C#.",
+            "ジャカルタ在住のソフトウェアエンジニア。Go、Java、C#によるバックエンドとクラウド基盤が専門です。",
+          ],
+        "years in software": ["tahun di software", "年のソフトウェア経験"],
+        projects: ["proyek", "件のプロジェクト"],
+        "Right now": ["Saat ini", "現在"],
+        "Contributing to Kratos, learning DevOps at Fast Campus, and reading The DevOps Handbook and Systems Performance.":
+          [
+            "Berkontribusi di Kratos, belajar DevOps di Fast Campus, serta membaca The DevOps Handbook dan Systems Performance.",
+            "Kratosに貢献し、Fast CampusでDevOpsを学習中。The DevOps HandbookとSystems Performanceを読んでいます。",
+          ],
+        Skills: ["Keahlian", "スキル"],
+        Contact: ["Kontak", "連絡先"],
+        Experiences: ["Pengalaman", "職歴"],
+        "September 2024 – present": [
+          "September 2024 – sekarang",
+          "2024年9月～現在",
+        ],
+        "Operations & Maintenance team supporting Store O2O, Store Inventory and the Order Management System.":
+          [
+            "Tim Operations & Maintenance yang mendukung Store O2O, Store Inventory, dan Order Management System.",
+            "運用保守チームで店舗O2O、在庫管理、注文管理システムを担当。",
+          ],
+        "Tap for details": ["Ketuk untuk detail", "タップして詳細"],
+        "December 2021 – November 2023": [
+          "Desember 2021 – November 2023",
+          "2021年12月～2023年11月",
+        ],
+        "Built REST APIs in Go, managed SQL databases, automated CI/CD with Docker, Kubernetes and AWS, and built event-driven microservices with Kafka in Scrum.":
+          [
+            "Membangun REST API dengan Go, mengelola database SQL, otomatisasi CI/CD dengan Docker, Kubernetes, dan AWS, serta microservices event-driven dengan Kafka dalam Scrum.",
+            "GoでREST APIを開発し、SQLデータベースを管理。Docker、Kubernetes、AWSでCI/CDを自動化し、Kafkaでイベント駆動型マイクロサービスを構築（スクラム）。",
+          ],
+        "December 2017 – November 2019": [
+          "Desember 2017 – November 2019",
+          "2017年12月～2019年11月",
+        ],
+        "Optimized die casting parameters, analyzed defects and downtime, worked across teams and documented SOPs.":
+          [
+            "Mengoptimalkan parameter die casting, menganalisis cacat dan downtime, berkolaborasi lintas tim, dan menyusun SOP.",
+            "ダイカスト条件の最適化、不良と停止の原因分析、部門間連携、SOP作成。",
+          ],
+        "September – November 2016": [
+          "September – November 2016",
+          "2016年9月～11月",
+        ],
+        "Hardware, software and network support, asset management and IT rollouts.":
+          [
+            "Dukungan hardware, software, dan jaringan, pengelolaan aset, serta implementasi proyek IT.",
+            "ハードウェア、ソフトウェア、ネットワークの支援と資産管理、IT導入。",
+          ],
+        Education: ["Pendidikan", "学歴"],
+        "Computer Science – Informatics, 2020 – 2024": [
+          "Ilmu Komputer – Informatika, 2020 – 2024",
+          "情報学（コンピュータサイエンス）2020～2024年",
+        ],
+        "Final project: prototype of a robotic automatic waste classification system with machine learning.":
+          [
+            "Tugas akhir: prototipe sistem klasifikasi sampah otomatis berbasis robotika dan machine learning.",
+            "卒業研究：機械学習とロボットによるゴミ自動分別システムの試作。",
+          ],
+        "Computer Network Engineering, 2014 – 2017": [
+          "Teknik Komputer dan Jaringan, 2014 – 2017",
+          "コンピュータネットワーク科 2014～2017年",
+        ],
+        "Project: design and implementation of an IoT-based smart school system.":
+          [
+            "Proyek: perancangan dan implementasi sistem sekolah pintar berbasis IoT.",
+            "課題：IoTを使ったスマートスクールシステムの設計と実装。",
+          ],
+        Certificate: ["Sertifikat", "資格"],
+        Portfolio: ["Portofolio", "作品"],
+        All: ["Semua", "すべて"],
+        "IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app.":
+          [
+            "Sistem IoT dan ML yang memilah sampah organik dan anorganik otomatis, dengan aplikasi riwayat Android.",
+            "有機・無機ゴミを自動分別するIoTと機械学習のシステム。履歴確認用Androidアプリ付き。",
+          ],
+        "Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy.":
+          [
+            "Aplikasi Android untuk mendiagnosis penyakit kelapa dari foto, akurasi uji 98,5%.",
+            "写真からココヤシの病気を診断するAndroidアプリ。テスト精度98.5%。",
+          ],
+        "Crowdfunding platform with Midtrans and Xendit payments and an admin panel.":
+          [
+            "Platform crowdfunding dengan pembayaran Midtrans dan Xendit serta panel admin.",
+            "MidtransとXendit決済、管理画面を備えたクラウドファンディング。",
+          ],
+        "Geographic data platform with a public map and a permission-based dashboard.":
+          [
+            "Platform data geografis dengan peta publik dan dashboard berizin.",
+            "公開地図と権限管理ダッシュボードを持つ地理データ基盤。",
+          ],
+        "Coupons and discounts with validation, usage limits and payment integration.":
+          [
+            "Kupon dan diskon dengan validasi, batas pemakaian, dan integrasi pembayaran.",
+            "検証、利用上限、決済連携を備えたクーポン機能。",
+          ],
+        "Backend for students, teachers, schedules, payments and academic records.":
+          [
+            "Backend untuk siswa, guru, jadwal, pembayaran, dan data akademik.",
+            "生徒、教員、時間割、支払い、成績を扱うバックエンド。",
+          ],
+        "Computer-based test with question bank, timer and scoring.": [
+          "Ujian berbasis komputer dengan bank soal, timer, dan penilaian.",
+          "問題管理、タイマー、採点機能を持つ試験システム。",
+        ],
+        "Multi-tenant SaaS POS with inventory, payments and sales reports.": [
+          "POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan.",
+          "在庫、決済、売上レポートを備えたマルチテナントPOS。",
+        ],
+        "Laundry management with order tracking and payments.": [
+          "Manajemen laundry dengan pelacakan order dan pembayaran.",
+          "注文追跡と決済を備えたランドリー管理。",
+        ],
+        "Motorcycle dealership CMS for stock, sales and reports.": [
+          "CMS dealer motor untuk stok, penjualan, dan laporan.",
+          "在庫、販売、報告を扱うバイク販売店向けCMS。",
+        ],
+        "👋 Introduction": ["👋 Perkenalan", "👋 自己紹介"],
+        "💼 Experiences": ["💼 Pengalaman", "💼 職歴"],
+        "🎓 Education": ["🎓 Pendidikan", "🎓 学歴"],
+        "🏅 Certificate": ["🏅 Sertifikat", "🏅 資格"],
+        "🗂️ Portfolio": ["🗂️ Portofolio", "🗂️ 作品"],
+        Theme: ["Tema", "テーマ"],
+        Dark: ["Gelap", "ダーク"],
+        Light: ["Terang", "ライト"],
+        Language: ["Bahasa", "言語"],
+        "Read more": ["Selengkapnya", "詳しく見る"],
+        Close: ["Tutup", "閉じる"],
+      };
+      const nodes = [],
+        w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      while (w.nextNode()) {
+        const n = w.currentNode,
+          raw = n.textContent,
+          k = Object.keys(T).find((k) => raw.trim() === k);
+        if (k) nodes.push([n, raw, k]);
+      }
+      const infos = $$("[data-info]").map((e) => [e, e.dataset.info]);
+      const save = (k, v) => {
+        try {
+          localStorage.setItem(k, v);
+        } catch {}
+      };
+      const press = (a, v) =>
+        $$(`[data-${a}]`).forEach((b) =>
+          b.setAttribute("aria-pressed", b.getAttribute("data-" + a) === v),
+        );
+      function setLang(l) {
+        const i = { id: 0, ja: 1 }[l];
+        if (i === undefined) l = "en";
+        document.documentElement.lang = l;
+        const tr = (k) => (l === "en" ? k : T[k][i]);
+        nodes.forEach(
+          ([n, raw, k]) => (n.textContent = raw.replace(k, () => tr(k))),
+        );
+        infos.forEach(([e, k]) => (e.dataset.info = tr(k)));
+        press("lang", l);
+        const c = cur;
+        cur = -1;
+        mark(Math.max(c, 0));
+      }
+      // #endregion Translations
+
+      // #region Theme, Color & Language Menu
+      function setTheme(v) {
+        document.documentElement.classList.toggle("light", v === "light");
+        press("theme-set", v);
+      }
+      const menu = $("#menu"),
+        more = $("#more"),
+        openMenu = (o) => {
+          menu.hidden = !o;
+          more.setAttribute("aria-expanded", o);
+        };
+      more.onclick = () => openMenu(menu.hidden);
+      addEventListener("click", (e) => {
+        if (!e.target.closest("#menu,#more")) openMenu(false);
+      });
+      addEventListener("keydown", (e) => {
+        if (e.key === "Escape") openMenu(false);
+      });
+      $$("[data-theme-set]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            setTheme(b.dataset.themeSet);
+            save("theme", b.dataset.themeSet);
+          }),
+      );
+      $$("[data-lang]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            setLang(b.dataset.lang);
+            save("lang", b.dataset.lang);
+          }),
+      );
+      function setColor(v) {
+        document.documentElement.dataset.c = v;
+        press("color", v);
+      }
+      $$("[data-color]").forEach(
+        (b) =>
+          (b.onclick = () => {
+            setColor(b.dataset.color);
+            save("color", b.dataset.color);
+          }),
+      );
+      let sl = "en",
+        st = "dark",
+        sc = "lavender";
+      try {
+        sc = localStorage.getItem("color") || sc;
+      } catch {}
+      try {
+        sl = localStorage.getItem("lang") || sl;
+        st = localStorage.getItem("theme") || st;
+      } catch {}
+      setColor(sc);
+      setTheme(st);
+      setLang(sl);
+      // #endregion Theme, Color & Language Menu
+    </script>
+  </body>
 </html>

@@ -32,7 +32,9 @@
         var d = document.documentElement;
         var c = localStorage.getItem("color");
         if (c === "forest" || c === "sunset") d.dataset.c = c;
-        d.classList.toggle("light", localStorage.getItem("theme") === "light");
+        // A saved choice wins; otherwise follow the device theme
+        var t = localStorage.getItem("theme");
+        d.classList.toggle("light", t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches);
       } catch (e) {}
       // #endregion Theme
     </script>

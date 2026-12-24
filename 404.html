@@ -10,6 +10,15 @@ permalink: /404.html
     <meta name="robots" content="noindex" />
     <title>Page not found | {{ site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}" />
+    <script>
+      var t = null;
+      try {
+        t = localStorage.getItem("theme");
+        var c = localStorage.getItem("color");
+        if (c === "forest" || c === "sunset") document.documentElement.dataset.c = c;
+      } catch (e) {}
+      document.documentElement.classList.toggle("light", t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches);
+    </script>
     <style>
       body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; padding: 24px; background: var(--bg); color: var(--ink); font-family: system-ui, sans-serif; }
       a { color: inherit; }
@@ -19,7 +28,7 @@ permalink: /404.html
     <main>
       <h1>404</h1>
       <p>The page you are looking for does not exist.</p>
-      <p><a href="{{ '/en/' | relative_url }}">Back to the portfolio</a></p>
+      <p><a href="{{ '/' | relative_url }}">Back to the portfolio</a></p>
     </main>
   </body>
 </html>

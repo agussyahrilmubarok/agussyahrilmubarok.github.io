@@ -7,6 +7,14 @@ document.getElementById("mode").onclick = () => {
 };
 // #endregion Theme Toggle
 
+// Follow device theme changes until the visitor picks a theme
+matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
+  try {
+    if (localStorage.getItem("theme")) return;
+  } catch (err) {}
+  document.documentElement.classList.toggle("light", e.matches);
+});
+
 // #region Table of Contents
 const toc = document.querySelector(".toc"),
   heads = [...document.querySelectorAll("article h2")];

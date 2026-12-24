@@ -115,6 +115,13 @@ $$("[data-theme-set]").forEach(
       save("theme", b.dataset.themeSet);
     }),
 );
+// Follow device theme changes until the visitor picks a theme
+matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
+  try {
+    if (localStorage.getItem("theme")) return;
+  } catch (err) {}
+  setTheme(e.matches ? "light" : "dark");
+});
 // Each language has its own page; remember the choice and keep the current section
 const sections = [
   "#intro",

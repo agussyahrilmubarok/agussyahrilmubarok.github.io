@@ -474,3 +474,28 @@ section {
   border: 1px solid var(--line);
 }
 /* #endregion Popup Actions */
+
+/* #region Profile Photo */
+.box.photo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.box.photo img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--a);
+}
+@media (max-width: 700px) {
+  .box.photo {
+    order: -1;
+  }
+  .box.photo img {
+    max-width: 160px;
+  }
+}
+/* #endregion Profile Photo */

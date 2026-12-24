@@ -100,7 +100,7 @@
       <section aria-label="Introduction" id="intro">
         <div class="wrap">
           <div class="bento">
-            <div class="box w6">
+            <div class="box w4">
               <button id="greet" aria-label="{{ t.hello }}">
                 <span aria-hidden="true" lang="{{ page.lang }}">{{ t.hello }}</span>
               </button>
@@ -127,6 +127,14 @@
                 >{{ t.playground }}</a
               >
               <!-- #endregion Profile buttons -->
+            </div>
+            <div class="box photo">
+              <img
+                src="{{ '/assets/img/profile.jpg' | relative_url }}"
+                alt="Agus Syahril Mubarok"
+                width="480"
+                height="480"
+              />
             </div>
             <div class="box half fb">
               <div class="big">4+</div>

@@ -1,0 +1,11 @@
+title: Agus Syahril Mubarok
+url: https://agussyahrilmubarok.github.io
+baseurl: ""
+exclude:
+  - README.md
+  - LICENSE.md
+  - Makefile
+  - todo.txt
+  - Gemfile
+  - Gemfile.lock
+  - vendor

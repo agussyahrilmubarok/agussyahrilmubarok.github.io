@@ -1,0 +1,90 @@
+- category: ml
+  style: w3 fa
+  title: BinIQ
+  stack: ESP32 · TensorFlow · Kotlin · Firebase
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: IoT and ML system that sorts organic and inorganic waste automatically, with an Android history app.
+    id: Sistem IoT dan ML yang memilah sampah organik dan anorganik otomatis, dengan aplikasi riwayat Android.
+    ja: 有機・無機ゴミを自動分別するIoTと機械学習のシステム。履歴確認用Androidアプリ付き。
+- category: ml
+  style: w3 fb
+  title: CocoDiag
+  stack: Kotlin · TensorFlow · Flask · Google Cloud
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Android app diagnosing coconut plant diseases from a photo, 98.5% test accuracy.
+    id: Aplikasi Android untuk mendiagnosis penyakit kelapa dari foto, akurasi uji 98,5%.
+    ja: 写真からココヤシの病気を診断するAndroidアプリ。テスト精度98.5%。
+- category: web
+  style: w4
+  title: BackerHub
+  stack: Go · Vue · PostgreSQL · Docker
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Crowdfunding platform with Midtrans and Xendit payments and an admin panel.
+    id: Platform crowdfunding dengan pembayaran Midtrans dan Xendit serta panel admin.
+    ja: MidtransとXendit決済、管理画面を備えたクラウドファンディング。
+- category: web
+  style: fc
+  title: GeoAdmin
+  stack: Java · Spring Boot · React
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Geographic data platform with a public map and a permission-based dashboard.
+    id: Platform data geografis dengan peta publik dan dashboard berizin.
+    ja: 公開地図と権限管理ダッシュボードを持つ地理データ基盤。
+- category: backend
+  style: ''
+  title: School Coupon Feature
+  stack: Java · Redis · Kafka
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Coupons and discounts with validation, usage limits and payment integration.
+    id: Kupon dan diskon dengan validasi, batas pemakaian, dan integrasi pembayaran.
+    ja: 検証、利用上限、決済連携を備えたクーポン機能。
+- category: backend
+  style: ''
+  title: School Management
+  stack: Go · PostgreSQL
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Backend for students, teachers, schedules, payments and academic records.
+    id: Backend untuk siswa, guru, jadwal, pembayaran, dan data akademik.
+    ja: 生徒、教員、時間割、支払い、成績を扱うバックエンド。
+- category: web
+  style: ''
+  title: TOEFL Course CBT
+  stack: PHP · Laravel · MySQL
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Computer-based test with question bank, timer and scoring.
+    id: Ujian berbasis komputer dengan bank soal, timer, dan penilaian.
+    ja: 問題管理、タイマー、採点機能を持つ試験システム。
+- category: web
+  style: ''
+  title: MZS Point of Sales
+  stack: PHP · Laravel · MySQL
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Multi-tenant SaaS POS with inventory, payments and sales reports.
+    id: POS SaaS multi-tenant dengan inventori, pembayaran, dan laporan.
+    ja: 在庫、決済、売上レポートを備えたマルチテナントPOS。
+- category: web
+  style: ''
+  title: Amanah Laundry
+  stack: PHP · Laravel · Midtrans
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Laundry management with order tracking and payments.
+    id: Manajemen laundry dengan pelacakan order dan pembayaran.
+    ja: 注文追跡と決済を備えたランドリー管理。
+- category: web
+  style: ''
+  title: FOS Motor CMS
+  stack: PHP · Laravel · MySQL
+  url: https://github.com/agussyahrilmubarok?tab=repositories
+  description:
+    en: Motorcycle dealership CMS for stock, sales and reports.
+    id: CMS dealer motor untuk stok, penjualan, dan laporan.
+    ja: 在庫、販売、報告を扱うバイク販売店向けCMS。

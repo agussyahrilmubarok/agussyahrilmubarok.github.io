@@ -1,0 +1,40 @@
+- style: w6
+  title: Software Engineer · HAND Enterprise Solutions Indonesia
+  period:
+    en: September 2024 – present
+    id: September 2024 – sekarang
+    ja: 2024年9月～現在
+  detail:
+    en: Operations & Maintenance team supporting Store O2O, Store Inventory and the Order Management System.
+    id: Tim Operations & Maintenance yang mendukung Store O2O, Store Inventory, dan Order Management System.
+    ja: 運用保守チームで店舗O2O、在庫管理、注文管理システムを担当。
+- style: w6
+  title: Backend Engineer · MZS Software House
+  period:
+    en: December 2021 – November 2023
+    id: Desember 2021 – November 2023
+    ja: 2021年12月～2023年11月
+  detail:
+    en: Built REST APIs in Go, managed SQL databases, automated CI/CD with Docker, Kubernetes and AWS, and built event-driven microservices with Kafka in Scrum.
+    id: Membangun REST API dengan Go, mengelola database SQL, otomatisasi CI/CD dengan Docker, Kubernetes, dan AWS, serta microservices event-driven dengan Kafka dalam Scrum.
+    ja: GoでREST APIを開発し、SQLデータベースを管理。Docker、Kubernetes、AWSでCI/CDを自動化し、Kafkaでイベント駆動型マイクロサービスを構築（スクラム）。
+- style: w3
+  title: Process Engineer · PT Astra Honda Motor
+  period:
+    en: December 2017 – November 2019
+    id: Desember 2017 – November 2019
+    ja: 2017年12月～2019年11月
+  detail:
+    en: Optimized die casting parameters, analyzed defects and downtime, worked across teams and documented SOPs.
+    id: Mengoptimalkan parameter die casting, menganalisis cacat dan downtime, berkolaborasi lintas tim, dan menyusun SOP.
+    ja: ダイカスト条件の最適化、不良と停止の原因分析、部門間連携、SOP作成。
+- style: w3
+  title: IT Support · Axioo Class Program
+  period:
+    en: September – November 2016
+    id: September – November 2016
+    ja: 2016年9月～11月
+  detail:
+    en: Hardware, software and network support, asset management and IT rollouts.
+    id: Dukungan hardware, software, dan jaringan, pengelolaan aset, serta implementasi proyek IT.
+    ja: ハードウェア、ソフトウェア、ネットワークの支援と資産管理、IT導入。

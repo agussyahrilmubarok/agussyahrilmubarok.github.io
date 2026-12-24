@@ -246,3 +246,20 @@ article blockquote {
   }
 }
 /* #endregion Navigation */
+
+/* #region Localized summary */
+.summary {
+  margin-top: 12px;
+  padding: 18px 22px;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--a);
+  border-radius: 18px;
+  background: var(--card);
+}
+.summary small {
+  color: var(--mute);
+}
+.summary[hidden] {
+  display: none;
+}
+/* #endregion Localized summary */

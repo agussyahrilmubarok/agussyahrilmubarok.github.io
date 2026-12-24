@@ -36,6 +36,18 @@ addEventListener("scroll", spy, { passive: true });
 spy();
 // #endregion Table of Contents
 
+// #region Localized Summary
+// Japanese is the default, matching the home page
+let lang = "ja";
+try {
+  lang = sessionStorage.getItem("pageLang") || localStorage.getItem("lang") || "ja";
+} catch (e) {}
+document.querySelectorAll("[data-summary]").forEach((el) => {
+  el.hidden = el.dataset.summary !== lang;
+  if (!el.hidden) document.getElementById("back").textContent = "← " + el.dataset.back;
+});
+// #endregion Localized Summary
+
 // #region Back Link
 // Return to the language page the visitor came from
 try {

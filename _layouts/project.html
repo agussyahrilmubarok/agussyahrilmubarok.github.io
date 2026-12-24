@@ -26,22 +26,7 @@
       content="{{ page.cover | default: '/assets/ico/android-chrome-512x512.png' | replace: '+', '%2B' | absolute_url }}"
     />
     <!-- #endregion SEO -->
-    <script>
-      // #region Theme (same as the home page)
-      try {
-        var d = document.documentElement;
-        var c = localStorage.getItem("color");
-        if (c === "forest" || c === "sunset") d.dataset.c = c;
-        // A saved choice wins; otherwise follow the device theme
-        var t = localStorage.getItem("theme");
-        d.classList.toggle("light", t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches);
-      } catch (e) {}
-      // #endregion Theme
-    </script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Figtree:wght@400;600&display=swap"
-      rel="stylesheet"
-    />
+    {% include theme.html %}
     <link
       rel="stylesheet"
       href="{{ '/assets/css/theme.css' | relative_url }}?v={{ site.time | date: '%s' }}"
@@ -73,6 +58,15 @@
         {% endif %}
       </header>
       <!-- #endregion Hero -->
+      <!-- #region Localized summary (the full case study is in English) -->
+      {% assign project = site.data.projects | where: "url", page.url | first %}
+      {% if project %}{% assign codes = "ja,id" | split: "," %}{% for code in codes %}{% assign t = site.data.i18n[code] %}
+      <aside class="summary" lang="{{ code }}" data-summary="{{ code }}" data-back="{{ t.portfolio | escape }}"{% if code != "ja" %} hidden{% endif %}>
+        <p>{{ project.description[code] | escape }}</p>
+        <small>{{ t.english_only | escape }}</small>
+      </aside>
+      {% endfor %}{% endif %}
+      <!-- #endregion Localized summary -->
       <!-- #region Article -->
       <div class="body">
         <nav class="toc" aria-label="On this page"></nav>

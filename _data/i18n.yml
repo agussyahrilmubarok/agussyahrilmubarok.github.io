@@ -34,6 +34,7 @@ ja:
   language: 言語
   more: 詳しく見る
   close: 閉じる
+  english_only: 詳しい事例紹介は英語のみです。
 en:
   title: Agus Syahril Mubarok | Software Engineer
   description: 'Portfolio of Agus Syahril Mubarok, a software engineer based in Jakarta: backend and cloud experience, education, certifications, and projects.'
@@ -106,3 +107,4 @@ id:
   language: Bahasa
   more: Selengkapnya
   close: Tutup
+  english_only: Studi kasus lengkap hanya tersedia dalam bahasa Inggris.

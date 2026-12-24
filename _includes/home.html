@@ -13,17 +13,13 @@
       try {
         // Project pages use this to link back to the same language
         sessionStorage.setItem("home", "{{ page.url | relative_url }}");
+        sessionStorage.setItem("pageLang", "{{ page.lang }}");
         {% if page.url == "/" %}// Japanese is the default; honor a language the visitor picked earlier
         var l = localStorage.getItem("lang");
-        if (l === "en" || l === "id") location.replace("/" + l + "/" + location.hash);
-        {% endif %}var d = document.documentElement;
-        var c = localStorage.getItem("color");
-        if (c === "forest" || c === "sunset") d.dataset.c = c;
-        // A saved choice wins; otherwise follow the device theme
-        var t = localStorage.getItem("theme");
-        d.classList.toggle("light", t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches);
-      } catch (e) {}
+        if (l === "en" || l === "id") location.replace("{{ '/' | relative_url }}" + l + "/" + location.hash);
+        {% endif %}      } catch (e) {}
     </script>
+    {% include theme.html %}
     <!-- #endregion Theme and language preference -->
     <!-- #region SEO -->
     <title>{{ t.title }}</title>
@@ -87,10 +83,6 @@
       }
     </script>
     <!-- #endregion SEO -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&amp;family=Figtree:wght@400;600&amp;display=swap"
-      rel="stylesheet"
-    />
     <!-- #region Stylesheet with cache busting -->
     <link
       rel="stylesheet"

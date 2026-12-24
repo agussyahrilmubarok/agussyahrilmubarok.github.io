@@ -10,15 +10,7 @@ permalink: /404.html
     <meta name="robots" content="noindex" />
     <title>Page not found | {{ site.title }}</title>
     <link rel="stylesheet" href="{{ '/assets/css/theme.css' | relative_url }}" />
-    <script>
-      var t = null;
-      try {
-        t = localStorage.getItem("theme");
-        var c = localStorage.getItem("color");
-        if (c === "forest" || c === "sunset") document.documentElement.dataset.c = c;
-      } catch (e) {}
-      document.documentElement.classList.toggle("light", t ? t === "light" : matchMedia("(prefers-color-scheme: light)").matches);
-    </script>
+    {% include theme.html %}
     <style>
       body { margin: 0; min-height: 100vh; display: grid; place-content: center; text-align: center; padding: 24px; background: var(--bg); color: var(--ink); font-family: system-ui, sans-serif; }
       a { color: inherit; }

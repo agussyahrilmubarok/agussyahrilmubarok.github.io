@@ -27,6 +27,16 @@ Commit `Gemfile.lock` after the first install so that builds are reproducible.
 | `_projects/` | Project case studies (English) |
 | `assets/` | Stylesheets, scripts, images, and documents |
 
+## Languages
+
+The home page is available in Japanese, English, and Indonesian. Project case studies are written in English; Japanese and Indonesian visitors also see a short summary taken from `_data/projects.yml`.
+
+## Shared pieces and assets
+
+- `_includes/theme.html` applies the saved theme on every page.
+- Fonts and icons are self-hosted in `assets/fonts/` and `assets/icons/`, with their licenses.
+- To add a home page section, add a `<section id>` and a nav button in the same order in `_includes/home.html`.
+
 ## Deployment
 
 Every push to `main` is deployed to GitHub Pages by `.github/workflows/pages.yml`.

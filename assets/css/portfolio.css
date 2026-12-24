@@ -386,23 +386,28 @@ a.btn {
   width: 22px;
   height: 22px;
   background: currentColor;
-  -webkit-mask: var(--icon) center / contain no-repeat;
-  mask: var(--icon) center / contain no-repeat;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
 }
-.ic-email {
-  --icon: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/solid/envelope.svg");
+.icons .ic-email {
+  -webkit-mask-image: url("../icons/envelope.svg");
+  mask-image: url("../icons/envelope.svg");
 }
-.ic-github {
-  --icon: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/brands/github.svg");
+.icons .ic-github {
+  -webkit-mask-image: url("../icons/github.svg");
+  mask-image: url("../icons/github.svg");
 }
-.ic-linkedin {
-  --icon: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/brands/linkedin-in.svg");
+.icons .ic-linkedin {
+  -webkit-mask-image: url("../icons/linkedin-in.svg");
+  mask-image: url("../icons/linkedin-in.svg");
 }
-.ic-medium {
-  --icon: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/brands/medium.svg");
+.icons .ic-medium {
+  -webkit-mask-image: url("../icons/medium.svg");
+  mask-image: url("../icons/medium.svg");
 }
-.ic-twitter {
-  --icon: url("https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.2/svgs/brands/x-twitter.svg");
+.icons .ic-twitter {
+  -webkit-mask-image: url("../icons/x-twitter.svg");
+  mask-image: url("../icons/x-twitter.svg");
 }
 /* #endregion Contact Icons */
 

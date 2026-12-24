@@ -1,6 +1,8 @@
 // #region Navigation
 const $ = (s) => document.querySelector(s),
   $$ = (s) => [...document.querySelectorAll(s)];
+// Sections come from the markup; nav buttons must follow the same order
+const sections = $$("#deck > section").map((s) => "#" + s.id);
 const deck = $("#deck"),
   nav = $("#nav"),
   tabs = $$("#nav button:not(#more)");
@@ -45,7 +47,7 @@ tabs.forEach(
 );
 addEventListener("keydown", (e) => {
   if ($("#dlg").open) return;
-  if (e.key === "ArrowRight") go(Math.min(cur + 1, 4));
+  if (e.key === "ArrowRight") go(Math.min(cur + 1, sections.length - 1));
   if (e.key === "ArrowLeft") go(Math.max(cur - 1, 0));
 });
 addEventListener("resize", () => (deck.scrollLeft = cur * deck.clientWidth));
@@ -123,13 +125,6 @@ matchMedia("(prefers-color-scheme: light)").addEventListener("change", (e) => {
   setTheme(e.matches ? "light" : "dark");
 });
 // Each language has its own page; remember the choice and keep the current section
-const sections = [
-  "#intro",
-  "#experiences",
-  "#education",
-  "#certificate",
-  "#portfolio",
-];
 $$("[data-lang]").forEach((a) =>
   a.addEventListener("click", () => {
     save("lang", a.dataset.lang);

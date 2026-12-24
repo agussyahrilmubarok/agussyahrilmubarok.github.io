@@ -420,17 +420,22 @@ html:lang(ja) h1 {
 
 /* #region Greeting */
 #greet {
-  width: 100%;
-  min-height: 180px;
+  display: block;
   font-family: "Bricolage Grotesque", system-ui, sans-serif;
-  font-size: clamp(2.2rem, 4.5vw, 3rem);
+  font-size: clamp(1.4rem, 3vw, 2rem);
   font-weight: 700;
+  line-height: 1.6;
+  color: var(--mute);
+}
+#intro h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  margin-bottom: 8px;
 }
 #greet span {
   display: inline-block;
 }
 #greet .in {
-  animation: greet-in 0.3s ease-out;
+  animation: greet-in 0.45s ease-out;
 }
 @keyframes greet-in {
   from {

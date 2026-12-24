@@ -38,7 +38,7 @@
     />
     <link
       rel="stylesheet"
-      href="{{ '/assets/css/project.css' | relative_url }}"
+      href="{{ '/assets/css/project.css' | relative_url }}?v={{ site.time | date: '%s' }}"
     />
   </head>
   <body>
@@ -87,6 +87,6 @@
       ><button id="mode" aria-label="Toggle light or dark mode">🌓</button
       ><a href="#" aria-label="Back to top">↑</a>
     </div>
-    <script src="{{ '/assets/js/project.js' | relative_url }}"></script>
+    <script src="{{ '/assets/js/project.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </body>
 </html>

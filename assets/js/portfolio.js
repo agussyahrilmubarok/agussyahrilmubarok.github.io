@@ -197,3 +197,41 @@ addEventListener("click", (e) => {
   iconButtons.forEach((b) => b.classList.toggle("open", b === hit));
 });
 // #endregion Profile Icon Buttons
+
+// #region Years of Experience Counter
+(() => {
+  const el = document.getElementById("years");
+
+  // Count months inclusively between two dates
+  const monthsBetween = (start, end) =>
+    (end.getFullYear() - start.getFullYear()) * 12 +
+    end.getMonth() - start.getMonth() + 1;
+
+  // JavaScript months are zero-based: 0 = January, 11 = December
+  const totalMonths =
+    monthsBetween(new Date(2021, 11), new Date(2023, 10)) + // MZS: Dec 2021 - Nov 2023
+    monthsBetween(new Date(2024, 8), new Date()); // HAND: Sep 2024 - present
+
+  const years = Math.floor(totalMonths / 12);
+
+  // Skip the animation for visitors who prefer reduced motion
+  if (reducedMotion.matches) {
+    el.textContent = years + "+";
+    return;
+  }
+
+  const DURATION = 1500; // milliseconds
+  let startTime;
+
+  const step = (now) => {
+    startTime ??= now;
+    const progress = Math.min((now - startTime) / DURATION, 1);
+    const eased = 1 - Math.pow(1 - progress, 3); // fast start, slow finish
+    el.textContent = Math.round(eased * years) + "+";
+    if (progress < 1) requestAnimationFrame(step);
+  };
+
+  el.textContent = "0+";
+  requestAnimationFrame(step);
+})();
+// #endregion Years of Experience Counter

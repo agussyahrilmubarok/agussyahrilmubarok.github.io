@@ -218,7 +218,7 @@ addEventListener("click", (e) => {
   const monthsBetween = (start, end) =>
     (end.getFullYear() - start.getFullYear()) * 12 +
     end.getMonth() - start.getMonth() + 1;
-function mark(i) {
+
   // JavaScript months are zero-based: 0 = January, 11 = December
   const totalMonths =
     monthsBetween(new Date(2021, 11), new Date(2023, 10)) + // MZS: Dec 2021 - Nov 2023

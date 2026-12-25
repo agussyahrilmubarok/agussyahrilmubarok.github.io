@@ -1,6 +1,7 @@
 title: Agus Syahril Mubarok
 url: https://agussyahrilmubarok.github.io
 baseurl: ""
+google_analytics: G-BNCRTGDCB0
 exclude:
   - README.md
   - LICENSE.md

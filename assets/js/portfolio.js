@@ -11,9 +11,18 @@ const behavior = () => (reducedMotion.matches ? "auto" : "smooth");
 let cur = -1,
   down = null,
   moved = false;
+let viewTimer;
+// Send the event only if the visitor stays on a section
+function trackSection(i) {
+  clearTimeout(viewTimer);
+  viewTimer = setTimeout(() => {
+    window.gtag?.("event", "section_view", { section_name: sections[i].slice(1) });
+  }, 800);
+}
 function mark(i) {
   if (i === cur || !tabs[i]) return;
   cur = i;
+  trackSection(i);
   tabs.forEach((b, n) => b.setAttribute("aria-current", n === i));
   center();
 }
@@ -70,6 +79,9 @@ $$(".pop").forEach(
       // Keep the native behavior for "open in new tab" clicks
       if (e.ctrlKey || e.metaKey || e.shiftKey) return;
       e.preventDefault();
+      window.gtag?.("event", "project_preview", {
+        project_name: b.querySelector("h3").textContent,
+      });
       $("#dt").textContent = b.querySelector("h3").textContent;
       $("#di").textContent = b.dataset.info;
       const link = $("#dl");
@@ -206,7 +218,7 @@ addEventListener("click", (e) => {
   const monthsBetween = (start, end) =>
     (end.getFullYear() - start.getFullYear()) * 12 +
     end.getMonth() - start.getMonth() + 1;
-
+function mark(i) {
   // JavaScript months are zero-based: 0 = January, 11 = December
   const totalMonths =
     monthsBetween(new Date(2021, 11), new Date(2023, 10)) + // MZS: Dec 2021 - Nov 2023

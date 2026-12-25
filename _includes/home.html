@@ -16,7 +16,7 @@
         sessionStorage.setItem("pageLang", "{{ page.lang }}");
         {% if page.url == "/" %}// Japanese is the default; honor a language the visitor picked earlier
         var l = localStorage.getItem("lang");
-        if (l === "en" || l === "id") location.replace("{{ '/' | relative_url }}" + l + "/" + location.hash);
+        if (l === "en" || l === "id") location.replace("{{ '/' | relative_url }}" + l + "/" + location.search + location.hash);
         {% endif %}      } catch (e) {}
     </script>
     {% include theme.html %}

@@ -23,8 +23,9 @@
     <meta property="og:url" content="{{ page.url | absolute_url }}" />
     <meta
       property="og:image"
-      content="{{ page.cover | default: '/assets/ico/android-chrome-512x512.png' | replace: '+', '%2B' | absolute_url }}"
+      content="{{ page.cover | default: '/assets/img/og-image.png' | replace: '+', '%2B' | absolute_url }}"
     />
+    <meta name="twitter:card" content="summary_large_image" />
     <!-- #endregion SEO -->
     {% include theme.html %}
     <link

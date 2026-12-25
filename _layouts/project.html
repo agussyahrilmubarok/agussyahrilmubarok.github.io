@@ -36,6 +36,9 @@
       rel="stylesheet"
       href="{{ '/assets/css/project.css' | relative_url }}?v={{ site.time | date: '%s' }}"
     />
+    <!-- #region Google Analytics -->
+    {% include analytics.html %}
+    <!-- #endregion -->
   </head>
   <body>
     <main class="page">

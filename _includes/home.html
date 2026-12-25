@@ -96,6 +96,9 @@
       href="{{ '/assets/css/portfolio.css' | relative_url }}?v={{ site.time | date: '%s' }}"
     />
     <!-- #endregion Stylesheet with cache busting -->
+    <!-- #region Google Analytics -->
+    {% include analytics.html %}
+    <!-- #endregion -->
   </head>
   <body>
     <main id="deck">

@@ -15,11 +15,21 @@ function mark(i) {
   if (i === cur || !tabs[i]) return;
   cur = i;
   tabs.forEach((b, n) => b.setAttribute("aria-current", n === i));
+  center();
+}
+function center() {
+  const tab = tabs[cur];
+  if (!tab) return;
   nav.scrollTo({
-    left: tabs[i].offsetLeft - (nav.clientWidth - tabs[i].offsetWidth) / 2,
+    left: tab.offsetLeft - (nav.clientWidth - tab.offsetWidth) / 2,
     behavior: behavior(),
   });
 }
+// The active label expands with a transition, so center again once it ends
+nav.addEventListener("transitionend", (e) => {
+  if (e.propertyName === "max-width" && e.target.closest("[aria-current=true]"))
+    center();
+});
 const go = (i) =>
   deck.scrollTo({ left: i * deck.clientWidth, behavior: behavior() });
 deck.addEventListener("scroll", () =>

@@ -260,6 +260,49 @@ nav #more {
   background: var(--card);
   border: 1px solid var(--line);
 }
+/* Icon-only tabs: the label shows on the active, focused, or hovered tab */
+nav button:not(#more) {
+  padding: 10px 14px;
+}
+nav .label {
+  display: inline-block;
+  max-width: 0;
+  overflow: hidden;
+  vertical-align: bottom;
+  opacity: 0;
+  transition:
+    max-width 0.25s,
+    margin 0.25s,
+    opacity 0.2s;
+}
+nav [aria-current="true"] .label,
+nav button:focus-visible .label {
+  max-width: 14em;
+  margin-left: 6px;
+  opacity: 1;
+}
+/* Touch screens have no real hover, so limit this to pointing devices */
+@media (hover: hover) {
+  nav button:hover .label {
+    max-width: 14em;
+    margin-left: 6px;
+    opacity: 1;
+  }
+}
+/* Tighter spacing so every icon fits on narrow phones */
+@media (max-width: 400px) {
+  nav {
+    gap: 2px;
+    padding: 5px;
+  }
+  nav button:not(#more) {
+    padding: 10px 8px;
+    font-size: 0.875rem;
+  }
+  nav #more {
+    width: 40px;
+  }
+}
 /* #endregion Floating Navigation */
 
 /* #region Detail Popup */

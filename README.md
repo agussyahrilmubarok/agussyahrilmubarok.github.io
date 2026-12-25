@@ -35,7 +35,7 @@ The home page is available in Japanese, English, and Indonesian. Project case st
 
 - `_includes/theme.html` applies the saved theme on every page.
 - Fonts and icons are self-hosted in `assets/fonts/` and `assets/icons/`, with their licenses.
-- To add a home page section, add a `<section id>` and a nav button in the same order in `_includes/home.html`.
+- To add a home page section, add a `<section id>` and a nav button (an icon span and a `.label` span) in the same order in `_includes/home.html`.
 
 ## Deployment
 

@@ -184,3 +184,16 @@ $("#dlg").addEventListener("click", (e) => {
   if (outside) e.currentTarget.close();
 });
 // #endregion Close Popup on Backdrop Click
+
+// #region Profile Icon Buttons
+// Touch screens have no hover: the first tap shows the text, the second opens the link
+const iconButtons = $$(".ibtn");
+const noHover = matchMedia("(hover: none)");
+addEventListener("click", (e) => {
+  const hit = e.target.closest(".ibtn");
+  // e.detail is 0 for keyboard activation, which opens right away
+  if (hit && noHover.matches && e.detail !== 0 && !hit.classList.contains("open"))
+    e.preventDefault();
+  iconButtons.forEach((b) => b.classList.toggle("open", b === hit));
+});
+// #endregion Profile Icon Buttons

@@ -542,3 +542,56 @@ section {
   }
 }
 /* #endregion Profile Photo */
+/* #region Profile Icon Buttons */
+.btn.ibtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px;
+  height: 48px;
+  padding: 0 13px;
+}
+.ibtn i {
+  width: 22px;
+  height: 22px;
+  background: currentColor;
+  -webkit-mask: center / contain no-repeat;
+  mask: center / contain no-repeat;
+}
+.ibtn .ic-id-card {
+  -webkit-mask-image: url("../icons/id-card.svg");
+  mask-image: url("../icons/id-card.svg");
+}
+.ibtn .ic-file-lines {
+  -webkit-mask-image: url("../icons/file-lines.svg");
+  mask-image: url("../icons/file-lines.svg");
+}
+.ibtn .ic-flask {
+  -webkit-mask-image: url("../icons/flask.svg");
+  mask-image: url("../icons/flask.svg");
+}
+/* The text stays in the page (for screen readers), only visually collapsed */
+.ibtn .label {
+  max-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  opacity: 0;
+  transition:
+    max-width 0.25s,
+    margin 0.25s,
+    opacity 0.2s;
+}
+.ibtn:focus-visible .label,
+.ibtn.open .label {
+  max-width: 12em;
+  margin-left: 8px;
+  opacity: 1;
+}
+@media (hover: hover) {
+  .ibtn:hover .label {
+    max-width: 12em;
+    margin-left: 8px;
+    opacity: 1;
+  }
+}
+/* #endregion Profile Icon Buttons */

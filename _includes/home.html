@@ -108,23 +108,23 @@
               <p>{{ t.intro }}</p>
               <!-- #region Profile buttons -->
               <a
-                class="btn"
+                class="btn ibtn"
                 href="{{ '/assets/cv.pdf' | relative_url }}"
                 rel="noopener"
                 target="_blank"
-                >{{ t.cv }}</a
+                ><i class="ic-id-card" aria-hidden="true"></i><span class="label">{{ t.cv }}</span></a
               ><a
-                class="btn"
+                class="btn ibtn"
                 href="{{ '/assets/resume.pdf' | relative_url }}"
                 rel="noopener"
                 target="_blank"
-                >{{ t.resume }}</a
+                ><i class="ic-file-lines" aria-hidden="true"></i><span class="label">{{ t.resume }}</span></a
               ><a
-                class="btn"
+                class="btn ibtn"
                 href="{{ '/playground' | relative_url }}"
                 rel="noopener"
                 target="_blank"
-                >{{ t.playground }}</a
+                ><i class="ic-flask" aria-hidden="true"></i><span class="label">{{ t.playground }}</span></a
               >
               <!-- #endregion Profile buttons -->
             </div>

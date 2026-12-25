@@ -35,6 +35,7 @@ The home page is available in Japanese, English, and Indonesian. Project case st
 
 - `_includes/theme.html` applies the saved theme on every page.
 - Fonts and icons are self-hosted in `assets/fonts/` and `assets/icons/`, with their licenses.
+- The profile buttons (CV, Resume, Playground) show an icon and reveal their text on hover or keyboard focus. On touch screens, the first tap shows the text and the second tap opens the link.
 - To add a home page section, add a `<section id>` and a nav button (an icon span and a `.label` span) in the same order in `_includes/home.html`.
 
 ## Deployment
